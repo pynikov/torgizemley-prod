@@ -1,0 +1,49 @@
+name: Проверка поставки
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quality:
+    name: Документация PHP JavaScript и MySQL
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: ci-isolated-password
+          MYSQL_DATABASE: torgizemley_ci
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -pci-isolated-password"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=12
+    steps:
+      - name: Получение исходников
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Подготовка PHP
+        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962
+        with:
+          php-version: '8.3'
+          extensions: pdo_mysql, mbstring, dom, gd, fileinfo, openssl
+          coverage: none
+      - name: Документация и контрольные суммы
+        run: python3 tests/documentation.py
+      - name: Синтаксис PHP
+        run: find . -name '*.php' -not -path './.git/*' -print0 | xargs -0 -n1 php -l
+      - name: Синтаксис JavaScript
+        run: find assets -name '*.js' -print0 | xargs -0 -n1 node --check
+      - name: Подготовка изолированной базы
+        env:
+          TORGIZEMLEY_TEST_DATABASE: torgizemley_ci
+          TORGIZEMLEY_TEST_PASSWORD: ci-isolated-password
+        run: php tests/setup.php
+      - name: Очистка HTML и атомарный обмен JSON
+        run: php tests/exchange.php "$GITHUB_WORKSPACE"

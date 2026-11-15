@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /resources/
+Disallow: /database/
+Disallow: /var/
+Disallow: /install.php
+Disallow: /search.php
+Disallow: /print.php
+Disallow: /download.php

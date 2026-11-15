@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500">
+  <!-- Фон -->
+  <rect width="600" height="500" fill="#f0f4f8"/>
+  
+  <!-- Здание 1 -->
+  <rect x="50" y="200" width="180" height="280" fill="#0d5268" rx="8"/>
+  <!-- Окна здания 1 -->
+  <rect x="70" y="230" width="35" height="40" fill="#4da8d0" rx="3"/>
+  <rect x="115" y="230" width="35" height="40" fill="#4da8d0" rx="3"/>
+  <rect x="160" y="230" width="35" height="40" fill="#4da8d0" rx="3"/>
+  <rect x="70" y="290" width="35" height="40" fill="#4da8d0" rx="3"/>
+  <rect x="115" y="290" width="35" height="40" fill="#4da8d0" rx="3"/>
+  <rect x="160" y="290" width="35" height="40" fill="#4da8d0" rx="3"/>
+  <rect x="70" y="350" width="35" height="40" fill="#4da8d0" rx="3"/>
+  <rect x="115" y="350" width="35" height="40" fill="#4da8d0" rx="3"/>
+  <rect x="160" y="350" width="35" height="40" fill="#4da8d0" rx="3"/>
+  <!-- Дверь -->
+  <rect x="105" y="420" width="55" height="60" fill="#267a9b" rx="4"/>
+  
+  <!-- Здание 2 (выше) -->
+  <rect x="250" y="120" width="200" height="360" fill="#ff5722" rx="8"/>
+  <!-- Окна здания 2 -->
+  <rect x="275" y="150" width="40" height="45" fill="#ffffff" rx="3"/>
+  <rect x="330" y="150" width="40" height="45" fill="#ffffff" rx="3"/>
+  <rect x="385" y="150" width="40" height="45" fill="#ffffff" rx="3"/>
+  <rect x="275" y="215" width="40" height="45" fill="#ffffff" rx="3"/>
+  <rect x="330" y="215" width="40" height="45" fill="#ffffff" rx="3"/>
+  <rect x="385" y="215" width="40" height="45" fill="#ffffff" rx="3"/>
+  <rect x="275" y="280" width="40" height="45" fill="#ffffff" rx="3"/>
+  <rect x="330" y="280" width="40" height="45" fill="#ffffff" rx="3"/>
+  <rect x="385" y="280" width="40" height="45" fill="#ffffff" rx="3"/>
+  <rect x="275" y="345" width="40" height="45" fill="#ffffff" rx="3"/>
+  <rect x="330" y="345" width="40" height="45" fill="#ffffff" rx="3"/>
+  <rect x="385" y="345" width="40" height="45" fill="#ffffff" rx="3"/>
+  <!-- Вход -->
+  <rect x="320" y="415" width="60" height="65" fill="#e64a19" rx="4"/>
+  
+  <!-- Здание 3 -->
+  <rect x="470" y="250" width="100" height="230" fill="#267a9b" rx="8"/>
+  <!-- Окна здания 3 -->
+  <rect x="485" y="280" width="30" height="35" fill="#ffffff" rx="3"/>
+  <rect x="525" y="280" width="30" height="35" fill="#ffffff" rx="3"/>
+  <rect x="485" y="330" width="30" height="35" fill="#ffffff" rx="3"/>
+  <rect x="525" y="330" width="30" height="35" fill="#ffffff" rx="3"/>
+  <rect x="485" y="380" width="30" height="35" fill="#ffffff" rx="3"/>
+  <rect x="525" y="380" width="30" height="35" fill="#ffffff" rx="3"/>
+  
+  <!-- Облака -->
+  <circle cx="100" cy="60" r="25" fill="#ffffff" opacity="0.8"/>
+  <circle cx="130" cy="55" r="30" fill="#ffffff" opacity="0.8"/>
+  <circle cx="160" cy="60" r="25" fill="#ffffff" opacity="0.8"/>
+  
+  <circle cx="400" cy="40" r="30" fill="#ffffff" opacity="0.8"/>
+  <circle cx="440" cy="35" r="35" fill="#ffffff" opacity="0.8"/>
+  <circle cx="480" cy="40" r="30" fill="#ffffff" opacity="0.8"/>
+  
+  <!-- Солнце -->
+  <circle cx="500" cy="80" r="40" fill="#ffc107" opacity="0.9"/>
+</svg>

@@ -1,0 +1,21 @@
+# Внутри server с HTTPS; замените пути своим корнем и сокетом PHP.
+root /var/www/torgizemley;
+index index.php;
+location ~ /\. { deny all; }
+location ~ ^/(resources|config|includes|database|var|docs|tests|bin)(/|$) { deny all; }
+location ~* \.(sql|log|bak|env|pem|md)$ { deny all; }
+location = /sitemap.xml { rewrite ^ /sitemap.php last; }
+location ~ ^/(catalog|reviews|articles)/page/([0-9]+)/?$ { rewrite ^/(catalog|reviews|articles)/page/([0-9]+)/?$ /$1.php?page=$2 last; }
+location ~ ^/(object|lot|article|page)/([a-zA-Z0-9-]+)/?$ { rewrite ^/(object|lot|article|page)/([a-zA-Z0-9-]+)/?$ /$1.php?slug=$2 last; }
+location ~ ^/(catalog|reviews|articles|contacts)/?$ { rewrite ^/(catalog|reviews|articles|contacts)/?$ /$1.php last; }
+location / { try_files $uri $uri/ =404; }
+location ~ \.php$ {
+    try_files $uri =404;
+    include fastcgi_params;
+    fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+    fastcgi_param HTTPS on;
+    fastcgi_pass unix:/run/php/php8.3-fpm.sock;
+    fastcgi_buffering off;
+    fastcgi_max_temp_file_size 0;
+}
+client_max_body_size 12m;

@@ -1,0 +1,15 @@
+/resources/installed.json
+/resources/install.lock
+/resources/runtime.php
+/var/*
+!/var/.htaccess
+/uploads/*
+!/uploads/.htaccess
+*.log
+*.bak
+.env
+*.pem
+.DS_Store
+
+__pycache__/
+*.pyc

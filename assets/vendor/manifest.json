@@ -1,0 +1,44 @@
+[
+  {
+    "name": "bootstrap",
+    "version": "5.3.9",
+    "source": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz",
+    "sha256": "06bdf78289c3c12ea99d40df84eedf6278c724c73eebf38f11f3a65b44ec8c94",
+    "license": "MIT"
+  },
+  {
+    "name": "quill",
+    "version": "2.0.3",
+    "source": "https://registry.npmjs.org/quill/-/quill-2.0.3.tgz",
+    "sha256": "3a8a6cb4383b65e93552ea3da79a796eb0be5d2ca08390f1add0208fb23e6f42",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "fullcalendar",
+    "version": "6.1.22",
+    "source": "https://registry.npmjs.org/fullcalendar/-/fullcalendar-6.1.22.tgz",
+    "sha256": "44d3b853622df17902c2e1f34113ef40492a80e1ad2a6bd103683307a74c123d",
+    "license": "MIT"
+  },
+  {
+    "name": "@fullcalendar/core",
+    "version": "6.1.22",
+    "source": "https://registry.npmjs.org/@fullcalendar/core/-/core-6.1.22.tgz",
+    "sha256": "e1d8521532555482c6f55314a96497eea477c0b11b6ddc13d3aa24279c84c367",
+    "license": "MIT"
+  },
+  {
+    "name": "chart.js",
+    "version": "4.6.1",
+    "source": "https://registry.npmjs.org/chart.js/-/chart.js-4.6.1.tgz",
+    "sha256": "9345dacdf4bb4c5d40321f4b9aafab6fe676d37a534fc0bc2d17c4c4e29c4f00",
+    "license": "MIT"
+  },
+  {
+    "name": "@fortawesome/fontawesome-free",
+    "version": "6.7.2",
+    "source": "https://registry.npmjs.org/@fortawesome/fontawesome-free/-/fontawesome-free-6.7.2.tgz",
+    "sha256": "794284b4ac7f3e30825bbeea1a073f542c45dff83f8146625f600f1015c9d52b",
+    "license": "(CC-BY-4.0 AND OFL-1.1 AND MIT)"
+  }
+]

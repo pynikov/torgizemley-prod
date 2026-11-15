@@ -1,0 +1,6 @@
+# Дополнительная защита админ-панели
+
+# Разрешить только PHP файлы
+<FilesMatch "\.(txt|md|log|sql)$">
+    Require all denied
+</FilesMatch>
