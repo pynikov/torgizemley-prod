@@ -1,15 +1,17 @@
 """Обновление реестров отслеживаемой поставки и SHA-256."""
 from pathlib import Path
 import subprocess,json,re,hashlib,html
+def noun(n,one,few,many):
+ return str(n)+' '+(many if 11<=n%100<=14 else one if n%10==1 else few if n%10 in (2,3,4) else many)
 R=Path(__file__).resolve().parents[1]
 files=sorted(R/x for x in subprocess.check_output(['git','ls-files'],cwd=R,text=True).splitlines())
 dirs=sorted({q for p in files for q in p.parents if q!=R and R in q.parents})
 files=[p for p in files if p.is_file()]
 # Учитываются все файлы Git; корень приводится отдельно.
 count=len(files);dc=len(dirs)
-p=R/'README.md';s=p.read_text(encoding='utf-8');s=re.sub(r'\*\*\d+ файлов и \d+ каталога\*\*',f'**{count} файлов и {dc} каталогов**',s);p.write_text(s,encoding='utf-8',newline='\n')
+p=R/'README.md';s=p.read_text(encoding='utf-8');s=re.sub(r'\*\*\d+ файл(?:ов|а)? и \d+ каталог(?:ов|а)?\*\*','**'+noun(count,'файл','файла','файлов')+' и '+noun(dc,'каталог','каталога','каталогов')+'**',s);p.write_text(s,encoding='utf-8',newline='\n')
 for p in [R/'docs/diagrams/structure.svg',R/'docs/diagrams/mobile/structure.svg']:
- s=p.read_text(encoding='utf-8');s=re.sub(r'\d+ файлов · \d+ каталога',f'{count} файлов · {dc} каталогов',s);p.write_text(s,encoding='utf-8',newline='\n')
+ s=p.read_text(encoding='utf-8');s=re.sub(r'\d+ файл(?:ов|а)? · \d+ каталог(?:ов|а)?',noun(count,'файл','файла','файлов')+' · '+noun(dc,'каталог','каталога','каталогов'),s);p.write_text(s,encoding='utf-8',newline='\n')
 rows=[];blocks=[]
 for d in [R,*dirs]:
  rel='/' if d==R else d.relative_to(R).as_posix()+'/'

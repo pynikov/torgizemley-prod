@@ -1,8 +1,8 @@
 # Структура репозитория
 
-210 файлов, 40 каталогов. Считаются все отслеживаемые файлы ветки `main`, включая документацию, локальные зависимости, инструменты и CI; корень учтён отдельно. В реестре — прямые и рекурсивные количества. `.git`, приватная конфигурация, вложения, журналы и рабочая БД исключены. Версия программы — 1.4.1; состав hosting ZIP фиксируется собственным манифестом внутри выпуска.
+217 файлов, 40 каталогов. Считаются все отслеживаемые файлы ветки `main`, включая документацию, локальные зависимости, инструменты и CI; корень учтён отдельно. В реестре — прямые и рекурсивные количества. `.git`, приватная конфигурация, вложения, журналы и рабочая БД исключены. Версия программы — 1.4.1; состав hosting ZIP фиксируется собственным манифестом внутри выпуска.
 
-<table width="100%"><thead><tr><th align="left">Каталог</th><th>Файлов прямо</th><th>Подкаталогов прямо</th><th>Файлов рекурсивно</th></tr></thead><tbody><tr><td>/</td><td>41</td><td>13</td><td>210</td></tr><tr><td>.github/</td><td>0</td><td>1</td><td>2</td></tr><tr><td>.github/workflows/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>admin/</td><td>24</td><td>1</td><td>26</td></tr><tr><td>admin/includes/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>api/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>assets/</td><td>6</td><td>4</td><td>57</td></tr><tr><td>assets/css/</td><td>3</td><td>0</td><td>3</td></tr><tr><td>assets/images/</td><td>13</td><td>0</td><td>13</td></tr><tr><td>assets/js/</td><td>3</td><td>0</td><td>3</td></tr><tr><td>assets/vendor/</td><td>1</td><td>6</td><td>32</td></tr><tr><td>assets/vendor/bootstrap/</td><td>1</td><td>1</td><td>10</td></tr><tr><td>assets/vendor/bootstrap/dist/</td><td>0</td><td>2</td><td>9</td></tr><tr><td>assets/vendor/bootstrap/dist/css/</td><td>8</td><td>0</td><td>8</td></tr><tr><td>assets/vendor/bootstrap/dist/js/</td><td>1</td><td>0</td><td>1</td></tr><tr><td>assets/vendor/calendar-core/</td><td>1</td><td>1</td><td>2</td></tr><tr><td>assets/vendor/calendar-core/locales/</td><td>1</td><td>0</td><td>1</td></tr><tr><td>assets/vendor/chartjs/</td><td>1</td><td>1</td><td>2</td></tr><tr><td>assets/vendor/chartjs/dist/</td><td>1</td><td>0</td><td>1</td></tr><tr><td>assets/vendor/fontawesome/</td><td>1</td><td>2</td><td>10</td></tr><tr><td>assets/vendor/fontawesome/css/</td><td>1</td><td>0</td><td>1</td></tr><tr><td>assets/vendor/fontawesome/webfonts/</td><td>8</td><td>0</td><td>8</td></tr><tr><td>assets/vendor/fullcalendar/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>assets/vendor/quill/</td><td>1</td><td>1</td><td>5</td></tr><tr><td>assets/vendor/quill/dist/</td><td>4</td><td>0</td><td>4</td></tr><tr><td>config/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>database/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>docs/</td><td>10</td><td>4</td><td>50</td></tr><tr><td>docs/assets/</td><td>0</td><td>1</td><td>9</td></tr><tr><td>docs/assets/wdsr/</td><td>9</td><td>0</td><td>9</td></tr><tr><td>docs/diagrams/</td><td>5</td><td>1</td><td>10</td></tr><tr><td>docs/diagrams/mobile/</td><td>5</td><td>0</td><td>5</td></tr><tr><td>docs/screenshots/</td><td>13</td><td>0</td><td>13</td></tr><tr><td>docs/technology-logos/</td><td>8</td><td>0</td><td>8</td></tr><tr><td>includes/</td><td>15</td><td>0</td><td>15</td></tr><tr><td>resources/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>templates/</td><td>0</td><td>1</td><td>4</td></tr><tr><td>templates/default/</td><td>4</td><td>0</td><td>4</td></tr><tr><td>tests/</td><td>3</td><td>0</td><td>3</td></tr><tr><td>tools/</td><td>3</td><td>0</td><td>3</td></tr><tr><td>var/</td><td>1</td><td>0</td><td>1</td></tr></tbody></table>
+<table width="100%"><thead><tr><th align="left">Каталог</th><th>Файлов прямо</th><th>Подкаталогов прямо</th><th>Файлов рекурсивно</th></tr></thead><tbody><tr><td>/</td><td>41</td><td>13</td><td>217</td></tr><tr><td>.github/</td><td>0</td><td>1</td><td>4</td></tr><tr><td>.github/workflows/</td><td>4</td><td>0</td><td>4</td></tr><tr><td>admin/</td><td>24</td><td>1</td><td>26</td></tr><tr><td>admin/includes/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>api/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>assets/</td><td>6</td><td>4</td><td>57</td></tr><tr><td>assets/css/</td><td>3</td><td>0</td><td>3</td></tr><tr><td>assets/images/</td><td>13</td><td>0</td><td>13</td></tr><tr><td>assets/js/</td><td>3</td><td>0</td><td>3</td></tr><tr><td>assets/vendor/</td><td>1</td><td>6</td><td>32</td></tr><tr><td>assets/vendor/bootstrap/</td><td>1</td><td>1</td><td>10</td></tr><tr><td>assets/vendor/bootstrap/dist/</td><td>0</td><td>2</td><td>9</td></tr><tr><td>assets/vendor/bootstrap/dist/css/</td><td>8</td><td>0</td><td>8</td></tr><tr><td>assets/vendor/bootstrap/dist/js/</td><td>1</td><td>0</td><td>1</td></tr><tr><td>assets/vendor/calendar-core/</td><td>1</td><td>1</td><td>2</td></tr><tr><td>assets/vendor/calendar-core/locales/</td><td>1</td><td>0</td><td>1</td></tr><tr><td>assets/vendor/chartjs/</td><td>1</td><td>1</td><td>2</td></tr><tr><td>assets/vendor/chartjs/dist/</td><td>1</td><td>0</td><td>1</td></tr><tr><td>assets/vendor/fontawesome/</td><td>1</td><td>2</td><td>10</td></tr><tr><td>assets/vendor/fontawesome/css/</td><td>1</td><td>0</td><td>1</td></tr><tr><td>assets/vendor/fontawesome/webfonts/</td><td>8</td><td>0</td><td>8</td></tr><tr><td>assets/vendor/fullcalendar/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>assets/vendor/quill/</td><td>1</td><td>1</td><td>5</td></tr><tr><td>assets/vendor/quill/dist/</td><td>4</td><td>0</td><td>4</td></tr><tr><td>config/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>database/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>docs/</td><td>11</td><td>4</td><td>51</td></tr><tr><td>docs/assets/</td><td>0</td><td>1</td><td>9</td></tr><tr><td>docs/assets/wdsr/</td><td>9</td><td>0</td><td>9</td></tr><tr><td>docs/diagrams/</td><td>5</td><td>1</td><td>10</td></tr><tr><td>docs/diagrams/mobile/</td><td>5</td><td>0</td><td>5</td></tr><tr><td>docs/screenshots/</td><td>13</td><td>0</td><td>13</td></tr><tr><td>docs/technology-logos/</td><td>8</td><td>0</td><td>8</td></tr><tr><td>includes/</td><td>15</td><td>0</td><td>15</td></tr><tr><td>resources/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>templates/</td><td>0</td><td>1</td><td>4</td></tr><tr><td>templates/default/</td><td>4</td><td>0</td><td>4</td></tr><tr><td>tests/</td><td>5</td><td>0</td><td>5</td></tr><tr><td>tools/</td><td>5</td><td>0</td><td>5</td></tr><tr><td>var/</td><td>1</td><td>0</td><td>1</td></tr></tbody></table>
 
 <details><summary>/ · 41 файлов</summary>
 
@@ -12,8 +12,10 @@
 
 
 </details>
-<details><summary>.github/workflows/ · 2 файлов</summary>
+<details><summary>.github/workflows/ · 4 файлов</summary>
 
+- `.github/workflows/functional.yml`
+- `.github/workflows/publication.yml`
 - `.github/workflows/quality.yml`
 - `.github/workflows/repository-style.yml`
 
@@ -203,7 +205,7 @@
 - `database/schema.sql`
 
 </details>
-<details><summary>docs/ · 10 файлов</summary>
+<details><summary>docs/ · 11 файлов</summary>
 
 - `docs/DATABASE.md`
 - `docs/DEPENDENCIES.md`
@@ -215,6 +217,7 @@
 - `docs/ROUTES.md`
 - `docs/SCREENS.md`
 - `docs/STRUCTURE.md`
+- `docs/TESTING.md`
 
 </details>
 <details><summary>docs/assets/ · 0 файлов</summary>
@@ -318,14 +321,16 @@
 - `templates/default/reviews_section.php`
 
 </details>
-<details><summary>tests/ · 3 файлов</summary>
+<details><summary>tests/ · 5 файлов</summary>
 
 - `tests/documentation.py`
 - `tests/exchange.php`
+- `tests/functional.py`
+- `tests/http_support.py`
 - `tests/setup.php`
 
 </details>
-<details><summary>tools/ · 3 файлов</summary>
+<details><summary>tools/ · 5 файлов</summary>
 
 
 </details>

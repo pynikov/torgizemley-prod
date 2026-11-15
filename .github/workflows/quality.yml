@@ -10,19 +10,6 @@ jobs:
     name: Документация PHP JavaScript и MySQL
     runs-on: ubuntu-24.04
     timeout-minutes: 15
-    services:
-      mysql:
-        image: mysql:8.0
-        env:
-          MYSQL_ROOT_PASSWORD: ci-isolated-password
-          MYSQL_DATABASE: torgizemley_ci
-        ports:
-          - 3306:3306
-        options: >-
-          --health-cmd="mysqladmin ping -h 127.0.0.1 -pci-isolated-password"
-          --health-interval=10s
-          --health-timeout=5s
-          --health-retries=12
     steps:
       - name: Получение исходников
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
@@ -40,10 +27,14 @@ jobs:
         run: find . -name '*.php' -not -path './.git/*' -print0 | xargs -0 -n1 php -l
       - name: Синтаксис JavaScript
         run: find assets -name '*.js' -print0 | xargs -0 -n1 node --check
+      - name: Запустить MySQL со случайным паролем
+        run: bash tools/start_ci_database.sh
       - name: Подготовка изолированной базы
         env:
           TORGIZEMLEY_TEST_DATABASE: torgizemley_ci
-          TORGIZEMLEY_TEST_PASSWORD: ci-isolated-password
         run: php tests/setup.php
       - name: Очистка HTML и атомарный обмен JSON
         run: php tests/exchange.php "$GITHUB_WORKSPACE"
+      - name: Удалить тестовый контейнер
+        if: always()
+        run: docker rm --force qa-ci-mysql

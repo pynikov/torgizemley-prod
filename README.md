@@ -13,10 +13,10 @@
 ### Разделы
 
 <table align="center" width="100%">
-<tr><td align="center" width="250"><a href="#overview">📌<br><strong>Обзор</strong></a></td><td align="center" width="250"><a href="#demo">🔑<br><strong>Демонстрация</strong></a></td><td align="center" width="250"><a href="#installation">🛠️<br><strong>Установка</strong></a></td><td align="center" width="250"><a href="#screens">💻<br><strong>Основные экраны</strong></a></td></tr>
-<tr><td align="center" width="250"><a href="#architecture">🧭<br><strong>Архитектура</strong></a></td><td align="center" width="250"><a href="#structure">📂<br><strong>Структура</strong></a></td><td align="center" width="250"><a href="#public">🌐<br><strong>Публичная часть</strong></a></td><td align="center" width="250"><a href="#backend">🔧<br><strong>Компоненты</strong></a></td></tr>
-<tr><td align="center" width="250"><a href="#administration">🔐<br><strong>Администрирование</strong></a></td><td align="center" width="250"><a href="#database">💾<br><strong>Данные</strong></a></td><td align="center" width="250"><a href="#technologies">🧰<br><strong>Технологии</strong></a></td><td align="center" width="250"><a href="#database">💾<br><strong>Данные</strong></a></td></tr>
-<tr><td align="center" width="250"><a href="#history">🕘<br><strong>История</strong></a></td><td align="center" width="250"><a href="docs/INDEX.md">📚<br><strong>Документация</strong></a></td><td align="center" width="250"><a href="https://github.com/pynikov/torgizemley-prod/releases/tag/v1.4.1">📦<br><strong>Скачать версию</strong></a></td><td align="center" width="250"><a href="https://torgizemley.wdsr.ru/">🚀<br><strong>Открыть демо</strong></a></td></tr>
+<tr><td align="center" width="25%"><a href="#overview">📌<br><strong>Описание приложения</strong></a></td><td align="center" width="25%"><a href="#demo">🔑<br><strong>Демонстрация и доступ</strong></a></td><td align="center" width="25%"><a href="#installation">🛠️<br><strong>Установка</strong></a></td><td align="center" width="25%"><a href="#screens">💻<br><strong>Основные экраны</strong></a></td></tr>
+<tr><td align="center" width="25%"><a href="#architecture">🧭<br><strong>Архитектура</strong></a></td><td align="center" width="25%"><a href="#structure">📂<br><strong>Структура проекта</strong></a></td><td align="center" width="25%"><a href="#public">🌐<br><strong>Публичная часть</strong></a></td><td align="center" width="25%"><a href="#workspaces">👥<br><strong>Рабочие разделы</strong></a></td></tr>
+<tr><td align="center" width="25%"><a href="#administration">🔐<br><strong>Администрирование</strong></a></td><td align="center" width="25%"><a href="#backend">🔧<br><strong>Сервер и сопровождение</strong></a></td><td align="center" width="25%"><a href="#technologies">🧰<br><strong>Технологии</strong></a></td><td align="center" width="25%"><a href="#database">💾<br><strong>База данных</strong></a></td></tr>
+<tr><td align="center" width="25%"><a href="#history">🕘<br><strong>История изменений</strong></a></td><td align="center" width="25%"><a href="docs/INDEX.md">📚<br><strong>Документация</strong></a></td></tr>
 </table>
 
 ---
@@ -141,7 +141,7 @@
 
 <p align="center"><a href="docs/diagrams/structure.svg"><picture><source media="(max-width:600px)" srcset="docs/diagrams/mobile/structure.svg"><img src="docs/diagrams/structure.svg" width="1000" alt="Структура поставки"></picture></a></p>
 
-**197 файлов и 38 каталогов**. Полный реестр файлов и каталогов: [STRUCTURE.md](docs/STRUCTURE.md). Подсчёт относится к отслеживаемому дереву текущей ветки `main`; рабочие данные, журналы, конфигурация и файлы владельца в неё не включены.
+**217 файлов и 40 каталогов**. Полный реестр файлов и каталогов: [STRUCTURE.md](docs/STRUCTURE.md). Подсчёт относится к отслеживаемому дереву текущей ветки `main`; рабочие данные, журналы, конфигурация и файлы владельца в неё не включены.
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
@@ -160,7 +160,7 @@
 
 <a id="workspaces"></a>
 
-## 🔧 Рабочие разделы
+## 👥 Рабочие разделы
 
 Сотрудник ведёт карточки участков, публикации, обращения и разрешённые задачи. Календарь и список задач поддерживают назначение, срок, приоритет, статус оплаты и приватность. Приватная задача доступна автору и администратору; назначенный сотрудник видит неприватные задачи.
 
@@ -179,7 +179,7 @@
 
 <a id="backend"></a>
 
-## 💾 Сервер и сопровождение
+## 🔧 Сервер и сопровождение
 
 [Установка](docs/INSTALL.md) · [Рабочие данные и резервирование](docs/OPERATIONS.md) · [Безопасность](SECURITY.md) · [Nginx](docs/nginx.conf.example)
 
@@ -254,12 +254,6 @@
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
-
-<p align="center"><strong><a href="https://wdsr.ru/">Создание сайтов WDSR.RU</a></strong><br>
-© 2026 Общество с ограниченной ответственностью «Веб Девелопмент Систем Рус»<br>
-<strong>ИНН</strong> 5043091883 · <strong>КПП</strong> 504301001 · <strong>ОГРН</strong> 1255000092995</p>
-
-<p align="center">Разработчик: <strong>Пыников Дмитрий Дмитриевич</strong> · @pynikovdd<br><a href="NOTICE">Сведения о правообладателе</a> · <a href="LICENSE">Условия использования</a></p>
 
 <!-- wdsr-attribution:start -->
 
