@@ -1,0 +1,67 @@
+{
+  "project": "Simple Icons",
+  "commit": "1bb2f6e6ea50f920de8d2f3d273ae48564a5eaee",
+  "license": "CC0 1.0",
+  "license_url": "https://raw.githubusercontent.com/simple-icons/simple-icons/1bb2f6e6ea50f920de8d2f3d273ae48564a5eaee/LICENSE.md",
+  "icons": [
+    {
+      "name": "vk",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/1bb2f6e6ea50f920de8d2f3d273ae48564a5eaee/icons/vk.svg"
+    },
+    {
+      "name": "telegram",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/1bb2f6e6ea50f920de8d2f3d273ae48564a5eaee/icons/telegram.svg"
+    },
+    {
+      "name": "x",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/1bb2f6e6ea50f920de8d2f3d273ae48564a5eaee/icons/x.svg"
+    },
+    {
+      "name": "youtube",
+      "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/1bb2f6e6ea50f920de8d2f3d273ae48564a5eaee/icons/youtube.svg"
+    }
+  ],
+  "original_marks": [
+    "dzen",
+    "max",
+    "rutube"
+  ],
+  "note": "SVG badges use CC0 Simple Icons paths for VK, Telegram, X and YouTube; the Dzen, MAX and RUTUBE marks and badge layout are original vectors. Platform names and marks identify their respective services.",
+  "profiles": [
+    {
+      "platform": "ВКонтакте",
+      "url": "https://vk.com/pynikovdd",
+      "handle": "@pynikovdd"
+    },
+    {
+      "platform": "Дзен",
+      "url": "https://dzen.ru/pynikovdd",
+      "handle": "@pynikovdd"
+    },
+    {
+      "platform": "Telegram",
+      "url": "https://t.me/pynikovdd",
+      "handle": "@pynikovdd"
+    },
+    {
+      "platform": "MAX",
+      "url": "https://max.ru/pynikovdd",
+      "handle": "@pynikovdd"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/pynikovdd",
+      "handle": "@pynikovdd"
+    },
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/@pynikovdd",
+      "handle": "@pynikovdd"
+    },
+    {
+      "platform": "RUTUBE",
+      "url": "https://rutube.ru/u/pynikovdd/",
+      "handle": "@pynikovdd"
+    }
+  ]
+}

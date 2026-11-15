@@ -18,7 +18,14 @@ class Check(HTMLParser):
   if tag=='summary':self.summaries[-1]+=1
   if tag=='table':assert a.get('width')=='100%','Ширина таблицы'
   if 'id' in a:self.ids.append(a['id'])
-  if tag=='img':assert a.get('alt') and not(a.get('width') and a.get('height'));self.images.append(a['src'])
+  if tag=='img':
+   assert a.get('alt');self.images.append(a['src'])
+   if a.get('width') and a.get('height'):
+    assert float(a['width'])>0 and float(a['height'])>0,'Размер изображения'
+    image=(p.parent/unquote(a['src'])).resolve()
+    if image.suffix=='.svg' and image.is_file():
+     view=list(map(float,ET.parse(image).getroot().attrib['viewBox'].split()))
+     assert abs(float(a['width'])/float(a['height'])-view[2]/view[3])<.01,'Искажены пропорции SVG'
   if tag=='source':self.images.append(a['srcset'])
   if tag=='a' and 'href' in a:self.links.append(a['href'])
  def handle_endtag(self,tag):

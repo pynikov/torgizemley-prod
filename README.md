@@ -14,8 +14,8 @@
 
 <table align="center" width="100%">
 <tr><td align="center" width="250"><a href="#overview">📌<br><strong>Обзор</strong></a></td><td align="center" width="250"><a href="#demo">🔑<br><strong>Демонстрация</strong></a></td><td align="center" width="250"><a href="#installation">🛠️<br><strong>Установка</strong></a></td><td align="center" width="250"><a href="#screens">💻<br><strong>Основные экраны</strong></a></td></tr>
-<tr><td align="center" width="250"><a href="#architecture">🧭<br><strong>Архитектура</strong></a></td><td align="center" width="250"><a href="#structure">📂<br><strong>Структура</strong></a></td><td align="center" width="250"><a href="#public">🌐<br><strong>Публичная часть</strong></a></td><td align="center" width="250"><a href="#workspaces">👥<br><strong>Кабинеты</strong></a></td></tr>
-<tr><td align="center" width="250"><a href="#administration">🔐<br><strong>Администрирование</strong></a></td><td align="center" width="250"><a href="#backend">🔧<br><strong>Серверная часть</strong></a></td><td align="center" width="250"><a href="#technologies">🧰<br><strong>Технологии</strong></a></td><td align="center" width="250"><a href="#database">💾<br><strong>База данных</strong></a></td></tr>
+<tr><td align="center" width="250"><a href="#architecture">🧭<br><strong>Архитектура</strong></a></td><td align="center" width="250"><a href="#structure">📂<br><strong>Структура</strong></a></td><td align="center" width="250"><a href="#public">🌐<br><strong>Публичная часть</strong></a></td><td align="center" width="250"><a href="#backend">🔧<br><strong>Компоненты</strong></a></td></tr>
+<tr><td align="center" width="250"><a href="#administration">🔐<br><strong>Администрирование</strong></a></td><td align="center" width="250"><a href="#database">💾<br><strong>Данные</strong></a></td><td align="center" width="250"><a href="#technologies">🧰<br><strong>Технологии</strong></a></td><td align="center" width="250"><a href="#database">💾<br><strong>Данные</strong></a></td></tr>
 <tr><td align="center" width="250"><a href="#history">🕘<br><strong>История</strong></a></td><td align="center" width="250"><a href="docs/INDEX.md">📚<br><strong>Документация</strong></a></td><td align="center" width="250"><a href="https://github.com/pynikov/torgizemley-prod/releases/tag/v1.4.1">📦<br><strong>Скачать версию</strong></a></td><td align="center" width="250"><a href="https://torgizemley.wdsr.ru/">🚀<br><strong>Открыть демо</strong></a></td></tr>
 </table>
 
@@ -30,7 +30,7 @@
 
 <details><summary><strong>👥 Роли и доступ · 2 роли</strong></summary>
 
-<table width="100%"><thead><tr><th width="250" align="left">Роль</th><th align="left">Рабочее пространство</th></tr></thead><tbody>
+<table width="100%"><thead><tr><th align="left" width="330">Роль</th><th align="left" width="670">Рабочее пространство</th></tr></thead><tbody>
 <tr><td>Администратор</td><td>Каталог, контент, обращения, все задачи, пользователи, настройки, безопасность и обмен JSON.</td></tr>
 <tr><td>Сотрудник</td><td>Рабочие карточки, материалы, обращения и разрешённые задачи; без управления аккаунтами, импортом и настройками.</td></tr>
 </tbody></table>
@@ -122,7 +122,7 @@
 <p align="center"><a href="docs/diagrams/server.svg"><picture><source media="(max-width:600px)" srcset="docs/diagrams/mobile/server.svg"><img src="docs/diagrams/server.svg" width="1000" alt="Серверная часть"></picture></a></p>
 
 
-<table width="100%"><thead><tr><th width="250" align="left">Компонент</th><th align="left">Поток и назначение</th></tr></thead><tbody>
+<table width="100%"><thead><tr><th align="left" width="330">Компонент</th><th align="left" width="670">Поток и назначение</th></tr></thead><tbody>
 <tr><td>Посетитель</td><td>HTTPS → публичный каталог, публикации и формы.</td></tr>
 <tr><td>Команда</td><td>HTTPS → административный раздел; сервер проверяет роль и доступ к задаче.</td></tr>
 <tr><td>Nginx / Apache</td><td>Выдаёт статику, закрывает служебные пути и передаёт PHP-запросы интерпретатору. На демонстрационном сервере используется Nginx → PHP-FPM.</td></tr>
@@ -160,7 +160,7 @@
 
 <a id="workspaces"></a>
 
-## 👥 Рабочие разделы
+## 🔧 Рабочие разделы
 
 Сотрудник ведёт карточки участков, публикации, обращения и разрешённые задачи. Календарь и список задач поддерживают назначение, срок, приоритет, статус оплаты и приватность. Приватная задача доступна автору и администратору; назначенный сотрудник видит неприватные задачи.
 
@@ -179,7 +179,7 @@
 
 <a id="backend"></a>
 
-## 🔧 Сервер и сопровождение
+## 💾 Сервер и сопровождение
 
 [Установка](docs/INSTALL.md) · [Рабочие данные и резервирование](docs/OPERATIONS.md) · [Безопасность](SECURITY.md) · [Nginx](docs/nginx.conf.example)
 
@@ -260,3 +260,34 @@
 <strong>ИНН</strong> 5043091883 · <strong>КПП</strong> 504301001 · <strong>ОГРН</strong> 1255000092995</p>
 
 <p align="center">Разработчик: <strong>Пыников Дмитрий Дмитриевич</strong> · @pynikovdd<br><a href="NOTICE">Сведения о правообладателе</a> · <a href="LICENSE">Условия использования</a></p>
+
+<!-- wdsr-attribution:start -->
+
+
+<hr>
+
+<p align="center">
+  <strong><a href="https://wdsr.ru/">Создание сайтов WDSR.RU</a></strong><br>
+  © 2026 Общество с ограниченной ответственностью «Веб Девелопмент Систем Рус»<br>
+  <strong>ИНН</strong> 5043091883 &nbsp;·&nbsp; <strong>КПП</strong> 504301001 &nbsp;·&nbsp; <strong>ОГРН</strong> 1255000092995
+</p>
+
+<p align="center">
+  Разработчик<br>
+  <strong>Пыников Дмитрий Дмитриевич</strong> &nbsp;·&nbsp; <a href="https://t.me/pynikovdd">@pynikovdd</a>
+</p>
+
+<p align="center">
+  <a href="https://vk.com/pynikovdd"><img src="docs/assets/wdsr/vk.svg" width="112" height="32" alt="ВКонтакте — @pynikovdd"></a>
+  <a href="https://dzen.ru/pynikovdd"><img src="docs/assets/wdsr/dzen.svg" width="112" height="32" alt="Дзен — @pynikovdd"></a>
+  <a href="https://t.me/pynikovdd"><img src="docs/assets/wdsr/telegram.svg" width="112" height="32" alt="Telegram — @pynikovdd"></a>
+  <a href="https://max.ru/pynikovdd"><img src="docs/assets/wdsr/max.svg" width="112" height="32" alt="MAX — @pynikovdd"></a>
+  <a href="https://x.com/pynikovdd"><img src="docs/assets/wdsr/x.svg" width="112" height="32" alt="X — @pynikovdd"></a>
+  <a href="https://www.youtube.com/@pynikovdd"><img src="docs/assets/wdsr/youtube.svg" width="112" height="32" alt="YouTube — @pynikovdd"></a>
+  <a href="https://rutube.ru/u/pynikovdd/"><img src="docs/assets/wdsr/rutube.svg" width="112" height="32" alt="RUTUBE — @pynikovdd"></a>
+</p>
+
+<p align="center"><a href="NOTICE">Сведения о правообладателе</a></p>
+
+
+<!-- wdsr-attribution:end -->
