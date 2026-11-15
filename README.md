@@ -13,10 +13,10 @@
 ### Разделы
 
 <table align="center" width="100%">
-<tr><td align="center" width="25%"><a href="#overview">📌<br><strong>Описание приложения</strong></a></td><td align="center" width="25%"><a href="#demo">🔑<br><strong>Демонстрация и доступ</strong></a></td><td align="center" width="25%"><a href="#installation">🛠️<br><strong>Установка</strong></a></td><td align="center" width="25%"><a href="#screens">💻<br><strong>Основные экраны</strong></a></td></tr>
-<tr><td align="center" width="25%"><a href="#architecture">🧭<br><strong>Архитектура</strong></a></td><td align="center" width="25%"><a href="#structure">📂<br><strong>Структура проекта</strong></a></td><td align="center" width="25%"><a href="#public">🌐<br><strong>Публичная часть</strong></a></td><td align="center" width="25%"><a href="#workspaces">👥<br><strong>Рабочие разделы</strong></a></td></tr>
-<tr><td align="center" width="25%"><a href="#administration">🔐<br><strong>Администрирование</strong></a></td><td align="center" width="25%"><a href="#backend">🔧<br><strong>Сервер и сопровождение</strong></a></td><td align="center" width="25%"><a href="#technologies">🧰<br><strong>Технологии</strong></a></td><td align="center" width="25%"><a href="#database">💾<br><strong>База данных</strong></a></td></tr>
-<tr><td align="center" width="25%"><a href="#history">🕘<br><strong>История изменений</strong></a></td><td align="center" width="25%"><a href="docs/INDEX.md">📚<br><strong>Документация</strong></a></td></tr>
+<tr><td align="center" width="250"><a href="#overview">📌<br><strong>Описание приложения</strong></a></td><td align="center" width="250"><a href="#demo">🔑<br><strong>Демонстрация и доступ</strong></a></td><td align="center" width="250"><a href="#installation">🛠️<br><strong>Установка</strong></a></td><td align="center" width="250"><a href="#screens">💻<br><strong>Основные экраны</strong></a></td></tr>
+<tr><td align="center" width="250"><a href="#architecture">🧭<br><strong>Архитектура</strong></a></td><td align="center" width="250"><a href="#structure">📂<br><strong>Структура проекта</strong></a></td><td align="center" width="250"><a href="#public">🌐<br><strong>Публичная часть</strong></a></td><td align="center" width="250"><a href="#workspaces">👥<br><strong>Рабочие разделы</strong></a></td></tr>
+<tr><td align="center" width="250"><a href="#administration">🔐<br><strong>Администрирование</strong></a></td><td align="center" width="250"><a href="#backend">🔧<br><strong>Сервер и сопровождение</strong></a></td><td align="center" width="250"><a href="#technologies">🧰<br><strong>Технологии</strong></a></td><td align="center" width="250"><a href="#database">💾<br><strong>База данных</strong></a></td></tr>
+<tr><td align="center" width="250"><a href="#history">🕘<br><strong>История изменений</strong></a></td><td align="center" width="250"><a href="docs/INDEX.md">📚<br><strong>Документация</strong></a></td></tr>
 </table>
 
 ---
