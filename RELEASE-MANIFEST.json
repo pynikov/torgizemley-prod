@@ -5,7 +5,7 @@
   "file_count": 210,
   "directory_count": 40,
   "sha256": {
-    ".editorconfig": "ac6bcfd3002fddd5886be1df49658cb4ebcbb528d9758ca1dd8de14dfbd30cb5",
+    ".editorconfig": "fbb87bedc2547f38f12c655e34a4b44f568aa0e5e40d77b14d75bb5a1079a347",
     ".gitattributes": "efbfdd656c4ac6b9fa358816e04b03f55a378dc92f24fc958d024756f8f6ba14",
     ".github/workflows/quality.yml": "43972c8e412920fd95829f852a05cc51f103953dd55256872e6391a9bb36db21",
     ".gitignore": "0a985ad18d2940e69b46d5f7c185b347923f42711ad7f7f4fb0e9a3145828509",
