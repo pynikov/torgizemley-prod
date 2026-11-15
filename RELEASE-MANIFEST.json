@@ -208,7 +208,7 @@
     "templates/default/reviews_section.php": "0a0cd9ef1770837b2bfa42748c9018a3116dd676629d06d6b70e22585b0afab9",
     "tests/documentation.py": "610a8a328068e2d11446a2071d7166dea4736621c00442df5f0b67437a4896b0",
     "tests/exchange.php": "155cb114261b219aa32381238850cc3d71c72365ada94d9f53e146ea11cd192d",
-    "tests/functional.py": "31b6f36ab25bab67cb3c3a40fb46cbc54f0e9824266e481f5bcf97474578b134",
+    "tests/functional.py": "e40b6d3ddb12fce21bbfd514ece78693d8aa4babb61e9b43effa1a9afea6b93a",
     "tests/http_support.py": "2b000175b00af621ab4f99877066e9e1774737892b66f207409f1c3e3cdd1f82",
     "tests/setup.php": "4d91411e9958a052a80d60fff16ebb4cdadd7fb5b5c2a10e3ecdc48b397671e4",
     "tools/check_publication.py": "87affd695816eafb084cdbac331714a263c9070ea426df5abf3434e22be78f01",

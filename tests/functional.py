@@ -47,7 +47,7 @@ with tempfile.TemporaryDirectory(prefix='torgi-functional-') as tmp:
         c.request('admin/crm.php',{**fields,'title':'','is_private':'0'},422);checks.append('создание задачи и валидация')
         employee_password=secrets.token_urlsafe(24)
         hash_value=php(web,'echo password_hash(getenv("CHECK_EMPLOYEE_PASSWORD"),PASSWORD_BCRYPT);',dict(env,CHECK_EMPLOYEE_PASSWORD=employee_password)).stdout
-        sql(web,"INSERT INTO users(username,password,full_name,role,status) VALUES(?,?,?,'employee','active')",['fixture.employee',hash_value,'Учебный сотрудник'])
+        sql(web,"INSERT INTO users(username,password,full_name,role,status) VALUES(?,?,?,'moderator','active')",['fixture.employee',hash_value,'Учебный сотрудник'])
         employee=Client(server.url);body,_=employee.request('admin/login.php')
         employee.request('admin/login.php',{'username':'fixture.employee','password':employee_password,'csrf_token':token(body,'csrf_token')},302)
         body,_=employee.request('admin/crm.php');employee_csrf=token(body,'csrf_token')
