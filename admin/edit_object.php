@@ -265,14 +265,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
                                 <div class="card-body">
                                     <div class="mb-3">
                                         <label for="characteristics" class="form-label">Характеристики</label>
-                                        <textarea class="form-control" id="characteristics" name="characteristics" rows="4"><?php echo htmlspecialchars($object['characteristics'] ?? ''); ?></textarea>
-                                        <small class="form-text text-muted">Основные характеристики объекта</small>
+                                        <textarea class="form-control" id="characteristics" name="characteristics" rows="4"><?php echo htmlspecialchars(lotAttributeText($object['characteristics'] ?? '')); ?></textarea>
+                                        <small class="form-text text-muted">Характеристики в формате «название : значение», каждая с новой строки</small>
                                     </div>
                                     
                                     <div class="mb-3">
                                         <label for="extra_attributes" class="form-label">Дополнительные атрибуты</label>
-                                        <textarea class="form-control" id="extra_attributes" name="extra_attributes" rows="4"><?php echo htmlspecialchars($object['extra_attributes'] ?? ''); ?></textarea>
-                                        <small class="form-text text-muted">Дополнительная информация и атрибуты</small>
+                                        <textarea class="form-control" id="extra_attributes" name="extra_attributes" rows="4"><?php echo htmlspecialchars(lotAttributeText($object['extra_attributes'] ?? '')); ?></textarea>
+                                        <small class="form-text text-muted">Дополнительные сведения в формате «название : значение»</small>
                                     </div>
                                     
                                     <div class="mb-3">

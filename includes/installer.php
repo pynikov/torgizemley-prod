@@ -137,7 +137,7 @@ final class TorgiInstaller {
         // Repeat HTTP protection proof before publishing ANY secret to an inside folder.
         if($v['selected_mode']==='protected')$this->state['storage_guard']=TorgiInstallStorage::verifyHttp($this->root,$v['storage_dir']);else $this->external($v['storage_dir']);
         $local=@fopen($this->root.'/resources/install.lock','xb');if(!$local)throw new RuntimeException('Установка уже начата или resources недоступен для записи.');
-        chmod($this->root.'/resources/install.lock',0600);$outside=null;$id=bin2hex(random_bytes(16));$status=['installation_id'=>$id,'phase'=>'preparing','version'=>'1.4.0','created_at'=>gmdate('c')];
+        chmod($this->root.'/resources/install.lock',0600);$outside=null;$id=bin2hex(random_bytes(16));$status=['installation_id'=>$id,'phase'=>'preparing','version'=>'1.4.1','created_at'=>gmdate('c')];
         try{
             self::lockState($local,$status);if(!is_dir($v['storage_dir'])&&!mkdir($v['storage_dir'],0700))throw new RuntimeException('Не удалось создать приватное хранилище.');
             foreach(['media','security','backups','branding','rate-limit','logs','sessions','tmp'] as $dir){$p=$v['storage_dir'].'/'.$dir;if(!is_dir($p)&&!mkdir($p,0700,true))throw new RuntimeException('Не удалось подготовить папки данных.');}
@@ -147,7 +147,7 @@ final class TorgiInstaller {
             $settings=['ENV'=>'production','BASE_URL'=>$v['app_url'],'DB_HOST'=>$v['db_host'],'DB_PORT'=>$v['db_port'],'DB_NAME'=>$v['db_name'],'DB_USER'=>$v['db_user'],'DB_PASS'=>$this->state['db_password'],'STORAGE_DIR'=>$v['storage_dir'],'STORAGE_MODE'=>$v['selected_mode'],'TIMEZONE'=>$v['timezone'],'TRUST_PROXY'=>'0','READ_ONLY_DEMO'=>'0'];
             if($v['selected_mode']==='protected'){$settings['STORAGE_GUARD']=$this->state['storage_guard'];$file=$v['storage_dir'].'/environment.php';$raw=TorgiInstallStorage::envelope($settings);}else{$file=$v['storage_dir'].'/environment.php';$raw='<?php return '.var_export($settings,true).';';}
             $status['phase']='configuration';self::lockState($local,$status);self::lockState($outside,$status);self::publish($file,$raw);
-            self::publish($this->root.'/resources/installed.json',json_encode(['env_file'=>$file,'installation_id'=>$id,'version'=>'1.4.0'],JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR));
+            self::publish($this->root.'/resources/installed.json',json_encode(['env_file'=>$file,'installation_id'=>$id,'version'=>'1.4.1'],JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR));
             $status['phase']='complete';$status['completed_at']=gmdate('c');self::lockState($outside,$status);self::lockState($local,$status);
             unset($_SESSION['torgi_installer']);session_regenerate_id(true);$this->state=[];
             return ['step'=>'success','values'=>['admin_username'=>$v['admin_username']],'csrf'=>'','checks'=>[],'errors'=>[],'demo_credentials'=>$result['demo_credentials'],'login_url'=>$v['app_url'].'/admin/login.php'];

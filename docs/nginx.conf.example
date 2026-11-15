@@ -2,9 +2,10 @@
 root /var/www/torgizemley;
 index index.php;
 location ~ /\. { deny all; }
-location ~ ^/(resources|config|includes|database|var|docs|tests|bin)(/|$) { deny all; }
+location ~ ^/(resources|config|includes|database|var|docs|tests|tools|bin)(/|$) { deny all; }
 location ~* \.(sql|log|bak|env|pem|md)$ { deny all; }
 location = /sitemap.xml { rewrite ^ /sitemap.php last; }
+location = /robots.txt { rewrite ^ /robots.php last; }
 location ~ ^/(catalog|reviews|articles)/page/([0-9]+)/?$ { rewrite ^/(catalog|reviews|articles)/page/([0-9]+)/?$ /$1.php?page=$2 last; }
 location ~ ^/(object|lot|article|page)/([a-zA-Z0-9-]+)/?$ { rewrite ^/(object|lot|article|page)/([a-zA-Z0-9-]+)/?$ /$1.php?slug=$2 last; }
 location ~ ^/(catalog|reviews|articles|contacts)/?$ { rewrite ^/(catalog|reviews|articles|contacts)/?$ /$1.php last; }

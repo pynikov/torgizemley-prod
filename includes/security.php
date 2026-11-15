@@ -34,7 +34,7 @@ function appRender(string $html):string{
   if(str_contains($_SERVER['SCRIPT_NAME']??'','search.php'))$meta.='<meta name="robots" content="noindex,follow">';
   $html=str_ireplace('</head>',$meta.'</head>',$html);
  }
- $html=str_ireplace('</head>','<link rel="stylesheet" href="'.BASE_URL.'assets/css/polish.css"><meta name="csrf-token" content="'.appEscape($_SESSION['csrf_token']??'').'"></head>',$html);
+ $html=str_ireplace('</head>','<link rel="stylesheet" href="'.BASE_URL.'assets/css/polish.css?v=1.4.1"><meta name="csrf-token" content="'.appEscape($_SESSION['csrf_token']??'').'"></head>',$html);
  if(PUBLIC_DEMO){$notice='<aside class="demo-strip"><span>ТоргиЗемлей · Демонстрация. Изменения и отправка данных отключены.</span><a href="'.BASE_URL.'admin/login.php">Обзор системы →</a></aside>';$html=preg_replace('~(<body\b[^>]*>)~i','$1'.$notice,$html,1);}
  $footer=str_contains($html,'id="wdsr-attribution"')?'':appFooter();
  return str_ireplace('</body>',$footer.'<script src="'.BASE_URL.'assets/js/polish.js" defer data-readonly="'.(PUBLIC_DEMO?'1':'0').'"></script></body>',$html);

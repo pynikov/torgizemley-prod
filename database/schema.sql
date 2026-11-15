@@ -1,4 +1,4 @@
--- ТоргиЗемлей 1.4.0. Схема новой установки, без пользовательских данных.
+-- ТоргиЗемлей 1.4.1. Схема новой установки, без пользовательских данных.
 SET FOREIGN_KEY_CHECKS=0;
 CREATE TABLE `admin_access_log` (
   `id` int NOT NULL AUTO_INCREMENT,

@@ -219,7 +219,7 @@ if (!$object) {
     <?php if ($object['description']): ?>
     <div class="section-title">ОПИСАНИЕ</div>
     <div class="description">
-        <?php echo nl2br(sanitize($object['description'])); ?>
+        <?php echo safeHtml(nl2br($object['description'])); ?>
     </div>
     <?php endif; ?>
     
@@ -273,29 +273,15 @@ if (!$object) {
     <?php if ($object['characteristics']): ?>
     <div class="section-title">ХАРАКТЕРИСТИКИ</div>
     <table>
-        <?php 
-        $characteristics = $object['characteristics'];
-        $items = preg_split('/\s*;\s*/', $characteristics);
-        $items = array_filter($items);
-        
-        foreach ($items as $item) {
-            $item = trim($item);
-            if ($item) {
-                if (strpos($item, ' : ') !== false) {
-                    list($label, $value) = explode(' : ', $item, 2);
-                    echo '<tr>';
-                    echo '<th>' . sanitize(trim($label)) . '</th>';
-                    echo '<td>' . sanitize(trim($value)) . '</td>';
-                    echo '</tr>';
-                } else {
-                    echo '<tr><td colspan="2">' . sanitize($item) . '</td></tr>';
-                }
-            }
-        }
-        ?>
+        <?php echo renderLotAttributes($object['characteristics']); ?>
     </table>
     <?php endif; ?>
     
+    <?php if ($object['extra_attributes']): ?>
+    <div class="section-title">ДОПОЛНИТЕЛЬНЫЕ СВЕДЕНИЯ</div>
+    <table><?php echo renderLotAttributes($object['extra_attributes']); ?></table>
+    <?php endif; ?>
+
     <!-- Информация о торгах -->
     <?php if ($object['trade_type'] || $object['auction_form'] || $object['platform']): ?>
     <div class="section-title">ИНФОРМАЦИЯ О ТОРГАХ</div>

@@ -338,7 +338,7 @@ $pageTitle = 'Админ-панель';
                                         <p class="text-muted mb-1 small">Пользователи</p>
                                         <h2 class="mb-0"><?php echo $stats['users']; ?></h2>
                                         <small class="text-muted">
-                                            <i class="fas fa-user-shield" style="color: #607d8b;"></i> Администраторов системы
+                                            <i class="fas fa-user-shield" style="color: #607d8b;"></i> Всего учётных записей
                                         </small>
                                     </div>
                                     <div class="stats-icon bg-secondary">

@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.0–1.4.1",
   "date": "2026-11-15",
   "images": [
     {
@@ -7,84 +7,96 @@
       "width": 1425,
       "height": 891,
       "bytes": 103776,
-      "sha256": "57765c189e970a7f86a671bd4116592ff64004b1a7769e12badf193911332328"
+      "sha256": "57765c189e970a7f86a671bd4116592ff64004b1a7769e12badf193911332328",
+      "version": "1.4.0"
     },
     {
       "file": "catalog.jpg",
       "width": 1425,
       "height": 891,
       "bytes": 94548,
-      "sha256": "0168a863e76dd1aca8dcc7597b35c30b45bbd920d40ad4d382b8e7a5576ee031"
+      "sha256": "0168a863e76dd1aca8dcc7597b35c30b45bbd920d40ad4d382b8e7a5576ee031",
+      "version": "1.4.0"
     },
     {
       "file": "crm.jpg",
       "width": 1425,
       "height": 891,
       "bytes": 118463,
-      "sha256": "57cc26e3a94061c7042353ad7a283d95d214c9105cf072aed22aa76ae87c1808"
+      "sha256": "57cc26e3a94061c7042353ad7a283d95d214c9105cf072aed22aa76ae87c1808",
+      "version": "1.4.0"
     },
     {
       "file": "dashboard.jpg",
       "width": 1425,
       "height": 891,
-      "bytes": 107967,
-      "sha256": "25491e75bdf9f7de459759b424d04eba4ed7fc46d01e74d5db73979e6a58ebb3"
+      "bytes": 107780,
+      "sha256": "2545230a44fb06da3d6db59622fc4e95db5608fb2d3b89fea5de0c42fa5f6413",
+      "version": "1.4.1"
     },
     {
       "file": "entry.jpg",
       "width": 1440,
       "height": 900,
-      "bytes": 78919,
-      "sha256": "b87244650b2df4c9606c01ccd4a265424f2bbd36b0db23d4ae39daa2ca9476b5"
+      "bytes": 78917,
+      "sha256": "4261d87d1fe5f0e811483b5ef721cd982d8b4aab08c629c20b29ce86d94bcc6f",
+      "version": "1.4.1"
     },
     {
       "file": "home.jpg",
       "width": 1425,
       "height": 891,
       "bytes": 143188,
-      "sha256": "2710fe17a0027f43d8f7ea610b8682300391ef912bd8f43f28990b7bf9e7048c"
+      "sha256": "2710fe17a0027f43d8f7ea610b8682300391ef912bd8f43f28990b7bf9e7048c",
+      "version": "1.4.0"
     },
     {
       "file": "installer.jpg",
       "width": 1440,
       "height": 900,
       "bytes": 69285,
-      "sha256": "6af56c0aca5b9353aea1b3365a0e0ccdf7963a32300d82dd72da7bd2c1a7cc91"
+      "sha256": "6af56c0aca5b9353aea1b3365a0e0ccdf7963a32300d82dd72da7bd2c1a7cc91",
+      "version": "1.4.0"
     },
     {
       "file": "mobile-crm.jpg",
       "width": 375,
       "height": 812,
       "bytes": 33617,
-      "sha256": "3fe72440196b488a7f34b0aaa657b5a6bcfca7a26306c9182fcde5dd665be487"
+      "sha256": "3fe72440196b488a7f34b0aaa657b5a6bcfca7a26306c9182fcde5dd665be487",
+      "version": "1.4.0"
     },
     {
       "file": "mobile-home.jpg",
       "width": 375,
       "height": 812,
       "bytes": 50893,
-      "sha256": "497d4ca7e62e303f1b4108cf85bc635ce681a8db7823e152fdcfbda39cc70775"
+      "sha256": "497d4ca7e62e303f1b4108cf85bc635ce681a8db7823e152fdcfbda39cc70775",
+      "version": "1.4.0"
     },
     {
       "file": "object.jpg",
       "width": 1425,
       "height": 891,
-      "bytes": 116902,
-      "sha256": "0d572d24f16ac2ec9b8bd4b70611520420a61a51c760910dc92621c957e0da25"
+      "bytes": 113097,
+      "sha256": "ce1f3acdd102d088e3a544d399348cbb17bba1b88035ffa964a64c3bdb183aba",
+      "version": "1.4.1"
     },
     {
       "file": "requests.jpg",
       "width": 1425,
       "height": 891,
       "bytes": 125548,
-      "sha256": "43ff997f12b7c8fbabb21d4dfa64037de3144fb62cda26701911a2114322f321"
+      "sha256": "43ff997f12b7c8fbabb21d4dfa64037de3144fb62cda26701911a2114322f321",
+      "version": "1.4.0"
     },
     {
       "file": "settings.jpg",
       "width": 1425,
       "height": 891,
-      "bytes": 105514,
-      "sha256": "45c5c32f9178e66c222453287043f102fd58bc339a0ad9707de2550948f32381"
+      "bytes": 107068,
+      "sha256": "76815596dda5e64b2e8204aee730f60201b8d6fbf01e6390da876512b469b9a0",
+      "version": "1.4.1"
     }
   ]
 }

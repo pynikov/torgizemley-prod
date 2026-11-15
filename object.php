@@ -351,7 +351,7 @@ include TEMPLATES_PATH . DEFAULT_TEMPLATE . '/header.php';
                         <?php if ($object['description']): ?>
                         <h5 class="mb-3">Описание</h5>
                         <div class="alert alert-light object-description">
-                            <?php echo nl2br(sanitize($object['description'])); ?>
+                        <?php echo safeHtml(nl2br($object['description'])); ?>
                         </div>
                         <?php endif; ?>
                         
@@ -407,29 +407,7 @@ include TEMPLATES_PATH . DEFAULT_TEMPLATE . '/header.php';
                         <div class="table-responsive">
                             <table class="table table-bordered">
                                 <tbody>
-                            <?php 
-                            // Разделяем по ; и парсим заголовок : значение
-                            $characteristics = $object['characteristics'];
-                            $items = preg_split('/\s*;\s*/', $characteristics);
-                            $items = array_filter($items);
-                            
-                            foreach ($items as $item) {
-                                $item = trim($item);
-                                if ($item) {
-                                    // Ищем разделитель :
-                                    if (strpos($item, ' : ') !== false) {
-                                        list($label, $value) = explode(' : ', $item, 2);
-                                        echo '<tr>';
-                                        echo '<th width="40%" class="fw-normal text-muted">' . sanitize(trim($label)) . '</th>';
-                                        echo '<td>' . sanitize(trim($value)) . '</td>';
-                                        echo '</tr>';
-                                    } else {
-                                        // Если нет разделителя, выводим как одну колонку
-                                        echo '<tr><td colspan="2">' . sanitize($item) . '</td></tr>';
-                                    }
-                                }
-                            }
-                            ?>
+                            <?php echo renderLotAttributes($object['characteristics']); ?>
                                 </tbody>
                             </table>
                         </div>
@@ -441,29 +419,7 @@ include TEMPLATES_PATH . DEFAULT_TEMPLATE . '/header.php';
                             <div class="card-body">
                                 <table class="table table-sm table-borderless mb-0">
                                     <tbody>
-                                <?php 
-                                // Разделяем по ; и парсим заголовок : значение
-                                $extraAttrs = $object['extra_attributes'];
-                                $items = preg_split('/\s*;\s*/', $extraAttrs);
-                                $items = array_filter($items);
-                                
-                                foreach ($items as $item) {
-                                    $item = trim($item);
-                                    if ($item) {
-                                        // Ищем разделитель :
-                                        if (strpos($item, ' : ') !== false) {
-                                            list($label, $value) = explode(' : ', $item, 2);
-                                            echo '<tr>';
-                                            echo '<td width="45%" class="fw-bold text-primary">' . sanitize(trim($label)) . '</td>';
-                                            echo '<td>' . sanitize(trim($value)) . '</td>';
-                                            echo '</tr>';
-                                        } else {
-                                            // Если нет разделителя, выводим как одну строку
-                                            echo '<tr><td colspan="2" class="text-muted"><em>' . sanitize($item) . '</em></td></tr>';
-                                        }
-                                    }
-                                }
-                                ?>
+                                <?php echo renderLotAttributes($object['extra_attributes']); ?>
                                     </tbody>
                                 </table>
                             </div>

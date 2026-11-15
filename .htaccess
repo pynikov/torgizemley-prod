@@ -38,7 +38,7 @@ RewriteBase /
 RewriteRule (^|/)\. - [F,L]
 RewriteRule ^robots\.txt$ robots.php [L]
 RewriteRule ^sitemap\.xml$ sitemap.php [L]
-RewriteRule ^(?:resources|database|includes|config|var|tests|docs|bin)(?:/|$) - [F,L]
+RewriteRule ^(?:resources|database|includes|config|var|tests|tools|docs|bin)(?:/|$) - [F,L]
 
 # HTTPS принудительно (раскомментируйте при наличии SSL)
 # RewriteCond %{HTTPS} off

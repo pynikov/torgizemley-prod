@@ -204,6 +204,36 @@ function createSlug($text) {
     return $text;
 }
 
+// Характеристики поддерживают JSON и прежний текстовый формат «поле : значение».
+function lotAttributeRows(string $raw): array {
+    $value=json_decode($raw,true,32);
+    if(json_last_error()===JSON_ERROR_NONE && is_array($value)) {
+        $rows=[];
+        foreach($value as $key=>$item) {
+            $text=is_array($item)?json_encode($item,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES):(is_bool($item)?($item?'Да':'Нет'):(string)$item);
+            $rows[]=[is_int($key)?'':(string)$key,$text];
+        }
+        return $rows;
+    }
+    $rows=[];
+    foreach(preg_split('/[;\r\n]+/u',$raw) as $line) {
+        $line=trim($line);if($line==='')continue;
+        $parts=preg_split('/\s*:\s*/u',$line,2);
+        $rows[]=count($parts)===2?[trim($parts[0]),trim($parts[1])]:['',$line];
+    }
+    return $rows;
+}
+function renderLotAttributes(string $raw): string {
+    $html='';
+    foreach(lotAttributeRows($raw) as [$label,$value]) {
+        $html.=$label!==''?'<tr><th style="width:40%">'.appEscape($label).'</th><td>'.appEscape($value).'</td></tr>':'<tr><td colspan="2">'.appEscape($value).'</td></tr>';
+    }
+    return $html;
+}
+function lotAttributeText(string $raw): string {
+    return implode("\n",array_map(static fn($row)=>($row[0]!==''?$row[0].' : ':'').$row[1],lotAttributeRows($raw)));
+}
+
 /**
  * Сгенерировать ЧПУ URL для страницы
  * @param string $page Страница (catalog, reviews, articles, contacts, object, article)
