@@ -118,6 +118,10 @@ PURPOSES={
 }
 
 def describe(path):
+    if '/menu/' in str(path).replace('\\','/') and str(path).endswith('.svg'):
+        import xml.etree.ElementTree as ET
+        _menu_title = ET.fromstring((R/str(path)).read_bytes()).find('{http://www.w3.org/2000/svg}title')
+        return ('Мобильная графическая кнопка: ' if str(path).endswith('-mobile.svg') else 'Графическая кнопка: ') + (_menu_title.text or '')
     p=PurePosixPath(path)
     if path in PURPOSES:return PURPOSES[path]
     if p.name in PURPOSES:return PURPOSES[p.name]

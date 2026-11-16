@@ -1,23 +1,62 @@
 # Структура репозитория
 
-217 файлов, 40 каталогов. Считаются все отслеживаемые файлы ветки `main`, включая документацию, локальные зависимости, инструменты и CI; корень учтён отдельно. В реестре — прямые и рекурсивные количества. `.git`, приватная конфигурация, вложения, журналы и рабочая БД исключены. Версия программы — 1.4.1; состав hosting ZIP фиксируется собственным манифестом внутри выпуска.
+242 файлов, 41 каталогов. Считаются все отслеживаемые файлы ветки `main`, включая документацию, локальные зависимости, инструменты и CI; корень учтён отдельно. В реестре — прямые и рекурсивные количества. `.git`, приватная конфигурация, вложения, журналы и рабочая БД исключены. Версия программы — 1.4.1; состав hosting ZIP фиксируется собственным манифестом внутри выпуска.
 
-<table width="100%"><thead><tr><th align="left">Каталог</th><th>Файлов прямо</th><th>Подкаталогов прямо</th><th>Файлов рекурсивно</th></tr></thead><tbody><tr><td>/</td><td>41</td><td>13</td><td>217</td></tr><tr><td>.github/</td><td>0</td><td>1</td><td>4</td></tr><tr><td>.github/workflows/</td><td>4</td><td>0</td><td>4</td></tr><tr><td>admin/</td><td>24</td><td>1</td><td>26</td></tr><tr><td>admin/includes/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>api/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>assets/</td><td>6</td><td>4</td><td>57</td></tr><tr><td>assets/css/</td><td>3</td><td>0</td><td>3</td></tr><tr><td>assets/images/</td><td>13</td><td>0</td><td>13</td></tr><tr><td>assets/js/</td><td>3</td><td>0</td><td>3</td></tr><tr><td>assets/vendor/</td><td>1</td><td>6</td><td>32</td></tr><tr><td>assets/vendor/bootstrap/</td><td>1</td><td>1</td><td>10</td></tr><tr><td>assets/vendor/bootstrap/dist/</td><td>0</td><td>2</td><td>9</td></tr><tr><td>assets/vendor/bootstrap/dist/css/</td><td>8</td><td>0</td><td>8</td></tr><tr><td>assets/vendor/bootstrap/dist/js/</td><td>1</td><td>0</td><td>1</td></tr><tr><td>assets/vendor/calendar-core/</td><td>1</td><td>1</td><td>2</td></tr><tr><td>assets/vendor/calendar-core/locales/</td><td>1</td><td>0</td><td>1</td></tr><tr><td>assets/vendor/chartjs/</td><td>1</td><td>1</td><td>2</td></tr><tr><td>assets/vendor/chartjs/dist/</td><td>1</td><td>0</td><td>1</td></tr><tr><td>assets/vendor/fontawesome/</td><td>1</td><td>2</td><td>10</td></tr><tr><td>assets/vendor/fontawesome/css/</td><td>1</td><td>0</td><td>1</td></tr><tr><td>assets/vendor/fontawesome/webfonts/</td><td>8</td><td>0</td><td>8</td></tr><tr><td>assets/vendor/fullcalendar/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>assets/vendor/quill/</td><td>1</td><td>1</td><td>5</td></tr><tr><td>assets/vendor/quill/dist/</td><td>4</td><td>0</td><td>4</td></tr><tr><td>config/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>database/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>docs/</td><td>11</td><td>4</td><td>51</td></tr><tr><td>docs/assets/</td><td>0</td><td>1</td><td>9</td></tr><tr><td>docs/assets/wdsr/</td><td>9</td><td>0</td><td>9</td></tr><tr><td>docs/diagrams/</td><td>5</td><td>1</td><td>10</td></tr><tr><td>docs/diagrams/mobile/</td><td>5</td><td>0</td><td>5</td></tr><tr><td>docs/screenshots/</td><td>13</td><td>0</td><td>13</td></tr><tr><td>docs/technology-logos/</td><td>8</td><td>0</td><td>8</td></tr><tr><td>includes/</td><td>15</td><td>0</td><td>15</td></tr><tr><td>resources/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>templates/</td><td>0</td><td>1</td><td>4</td></tr><tr><td>templates/default/</td><td>4</td><td>0</td><td>4</td></tr><tr><td>tests/</td><td>5</td><td>0</td><td>5</td></tr><tr><td>tools/</td><td>5</td><td>0</td><td>5</td></tr><tr><td>var/</td><td>1</td><td>0</td><td>1</td></tr></tbody></table>
+<table width="100%"><thead><tr><th align="left">Каталог</th><th>Файлов прямо</th><th>Подкаталогов прямо</th><th>Файлов рекурсивно</th></tr></thead><tbody><tr><td>/</td><td>40</td><td>13</td><td>242</td></tr><tr><td>.github/</td><td>0</td><td>1</td><td>3</td></tr><tr><td>.github/workflows/</td><td>3</td><td>0</td><td>3</td></tr><tr><td>admin/</td><td>24</td><td>1</td><td>26</td></tr><tr><td>admin/includes/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>api/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>assets/</td><td>6</td><td>4</td><td>57</td></tr><tr><td>assets/css/</td><td>3</td><td>0</td><td>3</td></tr><tr><td>assets/images/</td><td>13</td><td>0</td><td>13</td></tr><tr><td>assets/js/</td><td>3</td><td>0</td><td>3</td></tr><tr><td>assets/vendor/</td><td>1</td><td>6</td><td>32</td></tr><tr><td>assets/vendor/bootstrap/</td><td>1</td><td>1</td><td>10</td></tr><tr><td>assets/vendor/bootstrap/dist/</td><td>0</td><td>2</td><td>9</td></tr><tr><td>assets/vendor/bootstrap/dist/css/</td><td>8</td><td>0</td><td>8</td></tr><tr><td>assets/vendor/bootstrap/dist/js/</td><td>1</td><td>0</td><td>1</td></tr><tr><td>assets/vendor/calendar-core/</td><td>1</td><td>1</td><td>2</td></tr><tr><td>assets/vendor/calendar-core/locales/</td><td>1</td><td>0</td><td>1</td></tr><tr><td>assets/vendor/chartjs/</td><td>1</td><td>1</td><td>2</td></tr><tr><td>assets/vendor/chartjs/dist/</td><td>1</td><td>0</td><td>1</td></tr><tr><td>assets/vendor/fontawesome/</td><td>1</td><td>2</td><td>10</td></tr><tr><td>assets/vendor/fontawesome/css/</td><td>1</td><td>0</td><td>1</td></tr><tr><td>assets/vendor/fontawesome/webfonts/</td><td>8</td><td>0</td><td>8</td></tr><tr><td>assets/vendor/fullcalendar/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>assets/vendor/quill/</td><td>1</td><td>1</td><td>5</td></tr><tr><td>assets/vendor/quill/dist/</td><td>4</td><td>0</td><td>4</td></tr><tr><td>config/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>database/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>docs/</td><td>11</td><td>4</td><td>79</td></tr><tr><td>docs/assets/</td><td>0</td><td>2</td><td>37</td></tr><tr><td>docs/assets/menu/</td><td>28</td><td>0</td><td>28</td></tr><tr><td>docs/assets/wdsr/</td><td>9</td><td>0</td><td>9</td></tr><tr><td>docs/diagrams/</td><td>5</td><td>1</td><td>10</td></tr><tr><td>docs/diagrams/mobile/</td><td>5</td><td>0</td><td>5</td></tr><tr><td>docs/screenshots/</td><td>13</td><td>0</td><td>13</td></tr><tr><td>docs/technology-logos/</td><td>8</td><td>0</td><td>8</td></tr><tr><td>includes/</td><td>15</td><td>0</td><td>15</td></tr><tr><td>resources/</td><td>2</td><td>0</td><td>2</td></tr><tr><td>templates/</td><td>0</td><td>1</td><td>4</td></tr><tr><td>templates/default/</td><td>4</td><td>0</td><td>4</td></tr><tr><td>tests/</td><td>5</td><td>0</td><td>5</td></tr><tr><td>tools/</td><td>4</td><td>0</td><td>4</td></tr><tr><td>var/</td><td>1</td><td>0</td><td>1</td></tr></tbody></table>
 
-<details><summary>/ · 41 файлов</summary>
+<details><summary>/ · 40 файлов</summary>
 
+- `.editorconfig` — Правила доступа, окружения или инструментов: .editorconfig
+- `.gitattributes` — Правила доступа, окружения или инструментов: .gitattributes
+- `.gitignore` — Правила доступа, окружения или инструментов: .gitignore
+- `.htaccess` — Правила доступа, окружения или инструментов: .htaccess
+- `.user.ini` — Правила доступа, окружения или инструментов: .user.ini
+- `add_review_handler.php` — Обработка публичного отзыва с проверкой полей и ограничений
+- `article.php` — Публичная карточка опубликованной статьи
+- `articles.php` — Публичный список опубликованных статей
+- `catalog.php` — Каталог участков, фильтры и страницы результатов
+- `CHANGELOG.md` — Подтверждённая история продукта и отдельные редакции документации
+- `contacts.php` — Публичные контакты и форма обращения
+- `download.php` — Страница получения разрешённой поставки ТоргиЗемлей
+- `favicon.php` — Выдача проверенного значка сайта
+- `get_captcha.php` — Формирование проверочного задания публичной формы
+- `help.html` — Ресурс/метаданные help.html · .
+- `index.php` — Публичная главная с опубликованным содержимым и участками
+- `install.php` — HTTP-точка входа в мастер новой установки
+- `LICENSE` — Условия использования собственного кода
+- `links-simple-list.php` — Закрытый устаревший служебный перечень ссылок, ответ 404
+- `logo.php` — Выдача разрешённого изображения логотипа
+- `lot.php` — Совместимый адрес карточки лота
+- `media.php` — Контролируемая выдача изображений из приватного хранилища
+- `news.php` — Публичный список новостей и карточка публикации
+- `NOTICE` — Правообладатель, реквизиты WDSR и сведения о разработчике
+- `object.php` — Карточка участка, извещение и доступные действия посетителя
+- `page.php` — Публичная страница по разрешённому адресу
+- `print.php` — Печатное представление разрешённой карточки участка
+- `README.md` — Обзор продукта, навигация, ключевые функции и получение поставки
+- `RELEASE-MANIFEST.json` — Реестр, схема или справочное наполнение: RELEASE-MANIFEST
+- `reviews.php` — Публичные отзывы и форма их отправки
+- `robots.php` — Динамические правила индексации по настройкам сайта
+- `robots.txt` — Ресурс/метаданные robots.txt · .
+- `save_captcha.php` — Закрытый устаревший маршрут сохранения CAPTCHA, ответ 404
+- `search.php` — Поиск опубликованных материалов и участков
+- `SECURITY.md` — Постоянное руководство: SECURITY
+- `sitemap-generate.php` — Совместимая точка генерации карты публичных адресов
+- `sitemap.php` — Динамическая XML-карта опубликованных страниц и карточек
+- `submit_request.php` — Валидация и сохранение обращения посетителя
+- `upload.php` — Закрытый устаревший публичный загрузчик
+- `VERSION` — Ресурс/метаданные VERSION · .
 
 </details>
 <details><summary>.github/ · 0 файлов</summary>
 
 
 </details>
-<details><summary>.github/workflows/ · 4 файлов</summary>
+<details><summary>.github/workflows/ · 3 файлов</summary>
 
 - `.github/workflows/functional.yml` — Настройка CI: functional
 - `.github/workflows/publication.yml` — Настройка CI: publication
 - `.github/workflows/quality.yml` — Настройка CI: quality
-- `.github/workflows/repository-style.yml` — Настройка CI: repository-style
 
 </details>
 <details><summary>admin/ · 24 файлов</summary>
@@ -224,6 +263,38 @@
 
 
 </details>
+<details><summary>docs/assets/menu/ · 28 файлов</summary>
+
+- `docs/assets/menu/01-mobile.svg` — Мобильная графическая кнопка: 📌 Описание приложения
+- `docs/assets/menu/01.svg` — Графическая кнопка: 📌 Описание приложения
+- `docs/assets/menu/02-mobile.svg` — Мобильная графическая кнопка: 🔑 Демонстрация и доступ
+- `docs/assets/menu/02.svg` — Графическая кнопка: 🔑 Демонстрация и доступ
+- `docs/assets/menu/03-mobile.svg` — Мобильная графическая кнопка: 🛠️ Установка и обновление
+- `docs/assets/menu/03.svg` — Графическая кнопка: 🛠️ Установка и обновление
+- `docs/assets/menu/04-mobile.svg` — Мобильная графическая кнопка: 💻 Основные экраны
+- `docs/assets/menu/04.svg` — Графическая кнопка: 💻 Основные экраны
+- `docs/assets/menu/05-mobile.svg` — Мобильная графическая кнопка: 🧭 Архитектура
+- `docs/assets/menu/05.svg` — Графическая кнопка: 🧭 Архитектура
+- `docs/assets/menu/06-mobile.svg` — Мобильная графическая кнопка: 📂 Структура проекта
+- `docs/assets/menu/06.svg` — Графическая кнопка: 📂 Структура проекта
+- `docs/assets/menu/07-mobile.svg` — Мобильная графическая кнопка: 🌐 Публичная часть
+- `docs/assets/menu/07.svg` — Графическая кнопка: 🌐 Публичная часть
+- `docs/assets/menu/08-mobile.svg` — Мобильная графическая кнопка: 👥 Рабочие разделы команды
+- `docs/assets/menu/08.svg` — Графическая кнопка: 👥 Рабочие разделы команды
+- `docs/assets/menu/09-mobile.svg` — Мобильная графическая кнопка: 🔐 Администрирование
+- `docs/assets/menu/09.svg` — Графическая кнопка: 🔐 Администрирование
+- `docs/assets/menu/10-mobile.svg` — Мобильная графическая кнопка: 🔧 Серверная часть
+- `docs/assets/menu/10.svg` — Графическая кнопка: 🔧 Серверная часть
+- `docs/assets/menu/11-mobile.svg` — Мобильная графическая кнопка: 🧰 Технологии
+- `docs/assets/menu/11.svg` — Графическая кнопка: 🧰 Технологии
+- `docs/assets/menu/12-mobile.svg` — Мобильная графическая кнопка: 💾 Данные и связи
+- `docs/assets/menu/12.svg` — Графическая кнопка: 💾 Данные и связи
+- `docs/assets/menu/13-mobile.svg` — Мобильная графическая кнопка: 🕘 История изменений
+- `docs/assets/menu/13.svg` — Графическая кнопка: 🕘 История изменений
+- `docs/assets/menu/14-mobile.svg` — Мобильная графическая кнопка: 📚 Документация
+- `docs/assets/menu/14.svg` — Графическая кнопка: 📚 Документация
+
+</details>
 <details><summary>docs/assets/wdsr/ · 9 файлов</summary>
 
 - `docs/assets/wdsr/dzen.svg` — Фирменная кнопка или источник WDSR: dzen
@@ -330,8 +401,12 @@
 - `tests/setup.php` — Создание строго выделенной пустой учебной базы CI
 
 </details>
-<details><summary>tools/ · 5 файлов</summary>
+<details><summary>tools/ · 4 файлов</summary>
 
+- `tools/check_publication.py` — Поиск секретов в истории Git и публикуемых файлах
+- `tools/inventory.py` — Каталоги Git, схемы структуры и SHA-256 поставляемых исходников
+- `tools/package.py` — Раздельная упаковка hosting и полного комплекта исходников
+- `tools/start_ci_database.sh` — Одноразовая MySQL CI со случайным маскированным паролем
 
 </details>
 <details><summary>var/ · 1 файлов</summary>
