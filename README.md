@@ -47,9 +47,9 @@
 
 <details><summary><strong>👥 Роли и доступ · 2 роли</strong></summary>
 
-<table width="100%"><thead><tr><th align="left" width="330">Роль</th><th align="left" width="670">Рабочее пространство</th></tr></thead><tbody>
-<tr><td>Администратор</td><td>Каталог, контент, обращения, все задачи, пользователи, настройки, безопасность и обмен JSON.</td></tr>
-<tr><td>Сотрудник</td><td>Рабочие карточки, материалы, обращения и разрешённые задачи; без управления аккаунтами, импортом и настройками.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Роль</th><th width="670" align="left">Рабочее пространство</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Администратор</td><td align="left" valign="top">Каталог, контент, обращения, все задачи, пользователи, настройки, безопасность и обмен JSON.</td></tr>
+<tr><td align="left" valign="top">Сотрудник</td><td align="left" valign="top">Рабочие карточки, материалы, обращения и разрешённые задачи; без управления аккаунтами, импортом и настройками.</td></tr>
 </tbody></table>
 
 Одна установка использует общую базу команды. Изоляция независимых компаний не реализована. Приватная задача доступна автору и администратору; назначение сотруднику не отменяет признак приватности.
@@ -83,6 +83,8 @@
 
 ## 🛠️ Установка
 
+Инструкция описывает первый запуск и обновление сервиса земельных торгов.
+
 1. Скачайте `torgizemley-1.4.1-hosting.zip` из [выпуска 1.4.1](https://github.com/pynikov/torgizemley-prod/releases/tag/v1.4.1) и сверьте SHA-256 из `SHA256SUMS.txt`.
 2. Подготовьте HTTPS, PHP 8.3+ с расширениями из [инструкции](docs/INSTALL.md), пустую MySQL 8.0.16+ или MariaDB 10.6+ и приватное хранилище.
 3. Распакуйте hosting ZIP в корень сайта; примените [пример Nginx](docs/nginx.conf.example) либо поставляемые правила Apache.
@@ -101,6 +103,8 @@
 <a id="-основные-экраны"></a>
 
 ## 💻 Основные экраны
+
+На снимках показан основной сценарий работы сервиса земельных торгов.
 
 <details><summary>🖼️ Публичная главная</summary>
 
@@ -161,18 +165,20 @@
 
 ## 🧭 Архитектура
 
+Схема показывает, как запрос пользователя проходит между компонентами сервиса земельных торгов.
+
 <p align="center"><a href="docs/diagrams/platform.svg"><picture><source media="(max-width:600px)" srcset="docs/diagrams/mobile/platform.svg"><img src="docs/diagrams/platform.svg" width="1000" alt="Платформа ТоргиЗемлей"></picture></a></p>
 
 <p align="center"><a href="docs/diagrams/server.svg"><picture><source media="(max-width:600px)" srcset="docs/diagrams/mobile/server.svg"><img src="docs/diagrams/server.svg" width="1000" alt="Серверная часть"></picture></a></p>
 
 
-<table width="100%"><thead><tr><th align="left" width="330">Компонент</th><th align="left" width="670">Поток и назначение</th></tr></thead><tbody>
-<tr><td>Посетитель</td><td>HTTPS → публичный каталог, публикации и формы.</td></tr>
-<tr><td>Команда</td><td>HTTPS → административный раздел; сервер проверяет роль и доступ к задаче.</td></tr>
-<tr><td>Nginx / Apache</td><td>Выдаёт статику, закрывает служебные пути и передаёт PHP-запросы интерпретатору. На демонстрационном сервере используется Nginx → PHP-FPM.</td></tr>
-<tr><td>PHP / PDO</td><td>Проверяет сессии и ввод, обрабатывает формы, читает и изменяет MySQL в транзакциях.</td></tr>
-<tr><td>Приватное хранилище</td><td>Настройки, изображения и журналы; публичная выдача изображений проходит через PHP.</td></tr>
-<tr><td>Фоновые задачи</td><td>Обязательных cron и systemd-таймеров нет. Карта сайта и показатели строятся при запросе.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Компонент</th><th width="670" align="left">Поток и назначение</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Посетитель</td><td align="left" valign="top">HTTPS → публичный каталог, публикации и формы.</td></tr>
+<tr><td align="left" valign="top">Команда</td><td align="left" valign="top">HTTPS → административный раздел; сервер проверяет роль и доступ к задаче.</td></tr>
+<tr><td align="left" valign="top">Nginx / Apache</td><td align="left" valign="top">Выдаёт статику, закрывает служебные пути и передаёт PHP-запросы интерпретатору. На демонстрационном сервере используется Nginx → PHP-FPM.</td></tr>
+<tr><td align="left" valign="top">PHP / PDO</td><td align="left" valign="top">Проверяет сессии и ввод, обрабатывает формы, читает и изменяет MySQL в транзакциях.</td></tr>
+<tr><td align="left" valign="top">Приватное хранилище</td><td align="left" valign="top">Настройки, изображения и журналы; публичная выдача изображений проходит через PHP.</td></tr>
+<tr><td align="left" valign="top">Фоновые задачи</td><td align="left" valign="top">Обязательных cron и systemd-таймеров нет. Карта сайта и показатели строятся при запросе.</td></tr>
 </tbody></table>
 
 Обработка форм, доступ и работа с базой выполняются PHP. Браузер отвечает за редактор, календарь, диалоги и адаптивное меню. Обязательных фоновых процессов нет. Файлы конфигурации и пользовательские изображения хранятся приватно.
@@ -186,9 +192,11 @@
 
 ## 📂 Структура проекта
 
+Каталоги и точки входа помогают найти исходники сервиса земельных торгов.
+
 <p align="center"><a href="docs/diagrams/structure.svg"><picture><source media="(max-width:600px)" srcset="docs/diagrams/mobile/structure.svg"><img src="docs/diagrams/structure.svg" width="1000" alt="Структура поставки"></picture></a></p>
 
-**242 файла и 41 каталог**. Полный реестр файлов и каталогов: [STRUCTURE.md](docs/STRUCTURE.md). Подсчёт относится к отслеживаемому дереву текущей ветки `main`; рабочие данные, журналы, конфигурация и файлы владельца в неё не включены.
+**244 файла и 41 каталог**. Полный реестр файлов и каталогов: [STRUCTURE.md](docs/STRUCTURE.md). Подсчёт относится к отслеживаемому дереву текущей ветки `main`; рабочие данные, журналы, конфигурация и файлы владельца в неё не включены.
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
@@ -203,7 +211,7 @@
 
 <details><summary>🌐 Публичные страницы и обработчики · 26</summary>
 
-<table width="100%"><thead><tr><th align="left" width="300">Файл</th><th align="left" width="200">Раздел</th><th align="left" width="500">Назначение</th></tr></thead><tbody><tr><td><code>index.php</code></td><td>Главная</td><td>Обзор проекта, поиск, услуги, вопросы и отзывы</td></tr><tr><td><code>catalog.php</code></td><td>Каталог</td><td>Поиск, фильтры и страницы результатов</td></tr><tr><td><code>search.php</code></td><td>Результаты поиска</td><td>Номер извещения, предмет, стоимость, местоположение</td></tr><tr><td><code>object.php</code></td><td>Карточка участка</td><td>Условия, сведения извещения, сроки и заявка</td></tr><tr><td><code>lot.php</code></td><td>Совместимый адрес лота</td><td>Открывает ту же карточку по id или slug</td></tr><tr><td><code>print.php</code></td><td>Печать</td><td>Печатное представление карточки</td></tr><tr><td><code>articles.php</code></td><td>Статьи</td><td>Список опубликованных материалов</td></tr><tr><td><code>article.php</code></td><td>Статья</td><td>Материал и похожие публикации</td></tr><tr><td><code>news.php</code></td><td>Новости</td><td>Опубликованные новости</td></tr><tr><td><code>reviews.php</code></td><td>Отзывы</td><td>Отзывы, оценка, форма добавления</td></tr><tr><td><code>contacts.php</code></td><td>Обратная связь</td><td>Локальное сохранение обращения</td></tr><tr><td><code>page.php</code></td><td>Информационная страница</td><td>Опубликованная страница по slug</td></tr><tr><td><code>get_captcha.php</code></td><td>Контрольный вопрос</td><td>Вопрос для публичной формы в текущей сессии</td></tr><tr><td><code>submit_request.php</code></td><td>Заявка на объект</td><td>Проверка формы и сохранение обращения</td></tr><tr><td><code>add_review_handler.php</code></td><td>Отправка отзыва</td><td>Проверка формы и передача на модерацию</td></tr><tr><td><code>sitemap.php</code></td><td>Карта сайта</td><td>XML опубликованных материалов</td></tr><tr><td><code>sitemap-generate.php</code></td><td>Совместимый адрес sitemap</td><td>Та же динамическая карта сайта</td></tr><tr><td><code>logo.php</code></td><td>Логотип</td><td>Безопасная выдача изображения</td></tr><tr><td><code>favicon.php</code></td><td>Значок сайта</td><td>Безопасная выдача PNG</td></tr><tr><td><code>media.php</code></td><td>Изображения публикаций</td><td>Выдача PNG по случайному идентификатору</td></tr><tr><td><code>install.php</code></td><td>Установка</td><td>Мастер новой установки; после настройки закрыт</td></tr><tr><td><code>download.php</code></td><td>Дистрибутив</td><td>Загрузка подготовленного архива при наличии на сервере</td></tr><tr><td><code>robots.php</code></td><td>Правила индексирования</td><td>Формирует robots.txt с адресом карты сайта</td></tr><tr><td><code>api/cities-autocomplete.php</code></td><td>Города</td><td>Поиск городов в существующих лотах</td></tr><tr><td><code>api/autocomplete_location.php</code></td><td>Адреса</td><td>Поиск адресов участков</td></tr><tr><td>help.html</td><td>Руководство</td><td>Действия пользователя, доступ и установка</td></tr></tbody></table>
+<table width="100%"><thead><tr><th width="250" align="left">Файл</th><th width="250" align="left">Раздел</th><th width="500" align="left">Назначение</th></tr></thead><tbody><tr><td align="left" valign="top"><code>index.php</code></td><td align="left" valign="top">Главная</td><td align="left" valign="top">Обзор проекта, поиск, услуги, вопросы и отзывы</td></tr><tr><td align="left" valign="top"><code>catalog.php</code></td><td align="left" valign="top">Каталог</td><td align="left" valign="top">Поиск, фильтры и страницы результатов</td></tr><tr><td align="left" valign="top"><code>search.php</code></td><td align="left" valign="top">Результаты поиска</td><td align="left" valign="top">Номер извещения, предмет, стоимость, местоположение</td></tr><tr><td align="left" valign="top"><code>object.php</code></td><td align="left" valign="top">Карточка участка</td><td align="left" valign="top">Условия, сведения извещения, сроки и заявка</td></tr><tr><td align="left" valign="top"><code>lot.php</code></td><td align="left" valign="top">Совместимый адрес лота</td><td align="left" valign="top">Открывает ту же карточку по id или slug</td></tr><tr><td align="left" valign="top"><code>print.php</code></td><td align="left" valign="top">Печать</td><td align="left" valign="top">Печатное представление карточки</td></tr><tr><td align="left" valign="top"><code>articles.php</code></td><td align="left" valign="top">Статьи</td><td align="left" valign="top">Список опубликованных материалов</td></tr><tr><td align="left" valign="top"><code>article.php</code></td><td align="left" valign="top">Статья</td><td align="left" valign="top">Материал и похожие публикации</td></tr><tr><td align="left" valign="top"><code>news.php</code></td><td align="left" valign="top">Новости</td><td align="left" valign="top">Опубликованные новости</td></tr><tr><td align="left" valign="top"><code>reviews.php</code></td><td align="left" valign="top">Отзывы</td><td align="left" valign="top">Отзывы, оценка, форма добавления</td></tr><tr><td align="left" valign="top"><code>contacts.php</code></td><td align="left" valign="top">Обратная связь</td><td align="left" valign="top">Локальное сохранение обращения</td></tr><tr><td align="left" valign="top"><code>page.php</code></td><td align="left" valign="top">Информационная страница</td><td align="left" valign="top">Опубликованная страница по slug</td></tr><tr><td align="left" valign="top"><code>get_captcha.php</code></td><td align="left" valign="top">Контрольный вопрос</td><td align="left" valign="top">Вопрос для публичной формы в текущей сессии</td></tr><tr><td align="left" valign="top"><code>submit_request.php</code></td><td align="left" valign="top">Заявка на объект</td><td align="left" valign="top">Проверка формы и сохранение обращения</td></tr><tr><td align="left" valign="top"><code>add_review_handler.php</code></td><td align="left" valign="top">Отправка отзыва</td><td align="left" valign="top">Проверка формы и передача на модерацию</td></tr><tr><td align="left" valign="top"><code>sitemap.php</code></td><td align="left" valign="top">Карта сайта</td><td align="left" valign="top">XML опубликованных материалов</td></tr><tr><td align="left" valign="top"><code>sitemap-generate.php</code></td><td align="left" valign="top">Совместимый адрес sitemap</td><td align="left" valign="top">Та же динамическая карта сайта</td></tr><tr><td align="left" valign="top"><code>logo.php</code></td><td align="left" valign="top">Логотип</td><td align="left" valign="top">Безопасная выдача изображения</td></tr><tr><td align="left" valign="top"><code>favicon.php</code></td><td align="left" valign="top">Значок сайта</td><td align="left" valign="top">Безопасная выдача PNG</td></tr><tr><td align="left" valign="top"><code>media.php</code></td><td align="left" valign="top">Изображения публикаций</td><td align="left" valign="top">Выдача PNG по случайному идентификатору</td></tr><tr><td align="left" valign="top"><code>install.php</code></td><td align="left" valign="top">Установка</td><td align="left" valign="top">Мастер новой установки; после настройки закрыт</td></tr><tr><td align="left" valign="top"><code>download.php</code></td><td align="left" valign="top">Дистрибутив</td><td align="left" valign="top">Загрузка подготовленного архива при наличии на сервере</td></tr><tr><td align="left" valign="top"><code>robots.php</code></td><td align="left" valign="top">Правила индексирования</td><td align="left" valign="top">Формирует robots.txt с адресом карты сайта</td></tr><tr><td align="left" valign="top"><code>api/cities-autocomplete.php</code></td><td align="left" valign="top">Города</td><td align="left" valign="top">Поиск городов в существующих лотах</td></tr><tr><td align="left" valign="top"><code>api/autocomplete_location.php</code></td><td align="left" valign="top">Адреса</td><td align="left" valign="top">Поиск адресов участков</td></tr><tr><td align="left" valign="top">help.html</td><td align="left" valign="top">Руководство</td><td align="left" valign="top">Действия пользователя, доступ и установка</td></tr></tbody></table>
 </details>
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
@@ -228,9 +236,11 @@
 
 ## 🔐 Администрирование
 
+Администратор управляет настройками и доступом сервиса земельных торгов.
+
 <details><summary>⚙️ Разделы, формы и действия · 22</summary>
 
-<table width="100%"><thead><tr><th align="left" width="300">Файл</th><th align="left" width="200">Раздел</th><th align="left" width="500">Назначение</th></tr></thead><tbody><tr><td><code>admin/index.php</code></td><td>Панель управления</td><td>Показатели и последние обращения</td></tr><tr><td><code>admin/objects.php</code></td><td>Объекты</td><td>Поиск, фильтры, редактирование, удаление</td></tr><tr><td><code>admin/create_object.php</code></td><td>Новый объект</td><td>Создание извещения и лота в транзакции</td></tr><tr><td><code>admin/edit_object.php</code></td><td>Редактирование</td><td>Поля лота, суммы и сроки</td></tr><tr><td><code>admin/crm.php</code></td><td>Задачи CRM</td><td>Календарь, списки, статусы, приватность, назначение</td></tr><tr><td><code>admin/articles.php</code></td><td>Статьи</td><td>Создание, визуальный редактор, публикация, SEO</td></tr><tr><td><code>admin/pages.php</code></td><td>Страницы</td><td>Создание, редактирование, публикация, SEO</td></tr><tr><td><code>admin/news.php</code></td><td>Новости</td><td>Создание, изменение и публикация</td></tr><tr><td><code>admin/reviews.php</code></td><td>Отзывы</td><td>Модерация, оценка, ответ, редактирование</td></tr><tr><td><code>admin/requests.php</code></td><td>Заявки</td><td>Просмотр, статус, заметки, архив</td></tr><tr><td><code>admin/messages.php</code></td><td>Сообщения</td><td>Просмотр, статус, обратный звонок, заметки</td></tr><tr><td><code>admin/statistics.php</code></td><td>Статистика</td><td>Периоды, устройства, браузеры, посещения</td></tr><tr><td><code>admin/seo.php</code></td><td>SEO</td><td>Мета-теги, ЧПУ, карта сайта, значок, идентификаторы аналитики</td></tr><tr><td><code>admin/social.php</code></td><td>Ссылки проекта</td><td>Собственные HTTPS-ссылки; в демопримере не заданы</td></tr><tr><td><code>admin/settings.php</code></td><td>Настройки</td><td>Описание сайта, контакты и логотип</td></tr><tr><td><code>admin/users.php</code></td><td>Сотрудники</td><td>Создание, роль, статус, смена пароля</td></tr><tr><td><code>admin/security.php</code></td><td>Безопасность</td><td>Журналы, снимок файлов и проверка прав</td></tr><tr><td><code>admin/import.php</code></td><td>Импорт и экспорт</td><td>Переход к обработчику обмена JSON</td></tr><tr><td><code>admin/exchange.php</code></td><td>Обмен JSON</td><td>Атомарная загрузка и экспорт каталога</td></tr><tr><td><code>admin/upload_image.php</code></td><td>Изображение редактора</td><td>Проверка, перекодирование и приватное сохранение</td></tr><tr><td><code>admin/login.php</code></td><td>Вход</td><td>Авторизация или обзор демоверсии</td></tr><tr><td><code>admin/logout.php</code></td><td>Выход</td><td>Подтверждение POST; в демоверсии возврат на главную</td></tr></tbody></table>
+<table width="100%"><thead><tr><th width="250" align="left">Файл</th><th width="250" align="left">Раздел</th><th width="500" align="left">Назначение</th></tr></thead><tbody><tr><td align="left" valign="top"><code>admin/index.php</code></td><td align="left" valign="top">Панель управления</td><td align="left" valign="top">Показатели и последние обращения</td></tr><tr><td align="left" valign="top"><code>admin/objects.php</code></td><td align="left" valign="top">Объекты</td><td align="left" valign="top">Поиск, фильтры, редактирование, удаление</td></tr><tr><td align="left" valign="top"><code>admin/create_object.php</code></td><td align="left" valign="top">Новый объект</td><td align="left" valign="top">Создание извещения и лота в транзакции</td></tr><tr><td align="left" valign="top"><code>admin/edit_object.php</code></td><td align="left" valign="top">Редактирование</td><td align="left" valign="top">Поля лота, суммы и сроки</td></tr><tr><td align="left" valign="top"><code>admin/crm.php</code></td><td align="left" valign="top">Задачи CRM</td><td align="left" valign="top">Календарь, списки, статусы, приватность, назначение</td></tr><tr><td align="left" valign="top"><code>admin/articles.php</code></td><td align="left" valign="top">Статьи</td><td align="left" valign="top">Создание, визуальный редактор, публикация, SEO</td></tr><tr><td align="left" valign="top"><code>admin/pages.php</code></td><td align="left" valign="top">Страницы</td><td align="left" valign="top">Создание, редактирование, публикация, SEO</td></tr><tr><td align="left" valign="top"><code>admin/news.php</code></td><td align="left" valign="top">Новости</td><td align="left" valign="top">Создание, изменение и публикация</td></tr><tr><td align="left" valign="top"><code>admin/reviews.php</code></td><td align="left" valign="top">Отзывы</td><td align="left" valign="top">Модерация, оценка, ответ, редактирование</td></tr><tr><td align="left" valign="top"><code>admin/requests.php</code></td><td align="left" valign="top">Заявки</td><td align="left" valign="top">Просмотр, статус, заметки, архив</td></tr><tr><td align="left" valign="top"><code>admin/messages.php</code></td><td align="left" valign="top">Сообщения</td><td align="left" valign="top">Просмотр, статус, обратный звонок, заметки</td></tr><tr><td align="left" valign="top"><code>admin/statistics.php</code></td><td align="left" valign="top">Статистика</td><td align="left" valign="top">Периоды, устройства, браузеры, посещения</td></tr><tr><td align="left" valign="top"><code>admin/seo.php</code></td><td align="left" valign="top">SEO</td><td align="left" valign="top">Мета-теги, ЧПУ, карта сайта, значок, идентификаторы аналитики</td></tr><tr><td align="left" valign="top"><code>admin/social.php</code></td><td align="left" valign="top">Ссылки проекта</td><td align="left" valign="top">Собственные HTTPS-ссылки; в демопримере не заданы</td></tr><tr><td align="left" valign="top"><code>admin/settings.php</code></td><td align="left" valign="top">Настройки</td><td align="left" valign="top">Описание сайта, контакты и логотип</td></tr><tr><td align="left" valign="top"><code>admin/users.php</code></td><td align="left" valign="top">Сотрудники</td><td align="left" valign="top">Создание, роль, статус, смена пароля</td></tr><tr><td align="left" valign="top"><code>admin/security.php</code></td><td align="left" valign="top">Безопасность</td><td align="left" valign="top">Журналы, снимок файлов и проверка прав</td></tr><tr><td align="left" valign="top"><code>admin/import.php</code></td><td align="left" valign="top">Импорт и экспорт</td><td align="left" valign="top">Переход к обработчику обмена JSON</td></tr><tr><td align="left" valign="top"><code>admin/exchange.php</code></td><td align="left" valign="top">Обмен JSON</td><td align="left" valign="top">Атомарная загрузка и экспорт каталога</td></tr><tr><td align="left" valign="top"><code>admin/upload_image.php</code></td><td align="left" valign="top">Изображение редактора</td><td align="left" valign="top">Проверка, перекодирование и приватное сохранение</td></tr><tr><td align="left" valign="top"><code>admin/login.php</code></td><td align="left" valign="top">Вход</td><td align="left" valign="top">Авторизация или обзор демоверсии</td></tr><tr><td align="left" valign="top"><code>admin/logout.php</code></td><td align="left" valign="top">Выход</td><td align="left" valign="top">Подтверждение POST; в демоверсии возврат на главную</td></tr></tbody></table>
 </details>
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
@@ -242,6 +252,8 @@
 <a id="-сервер-и-сопровождение"></a>
 
 ## 🔧 Компоненты
+
+Серверные компоненты выполняют основные операции сервиса земельных торгов.
 
 [Установка](docs/INSTALL.md) · [Рабочие данные и резервирование](docs/OPERATIONS.md) · [Безопасность](SECURITY.md) · [Nginx](docs/nginx.conf.example)
 
@@ -257,10 +269,30 @@
 
 ## 🧰 Технологии
 
-<p align="center"><a href="docs/diagrams/technologies.svg"><picture><source media="(max-width:600px)" srcset="docs/diagrams/mobile/technologies.svg"><img src="docs/diagrams/technologies.svg" width="1000" alt="Основные технологии ТоргиЗемлей"></picture></a></p>
+PHP формирует каталог и рабочие кабинеты, MySQL хранит участки и извещения, а JavaScript управляет интерактивными формами.
+
+<p align="center"><picture>
+  <source media="(max-width:600px)" srcset="docs/assets/technologies-mobile.svg">
+  <img src="docs/assets/technologies.svg" width="1028" alt="Технологии проекта">
+</picture></p>
 
 
-[Версии и назначение всех компонентов](docs/DEPENDENCIES.md). PHP 8.3+, MySQL 8.0.16+ или MariaDB 10.6+. Библиотеки браузера поставляются локально; сборка Node.js на хостинге не требуется.
+<details>
+<summary>Технология / Применение</summary>
+
+<table width="100%"><thead><tr><th width="330" align="left">Технология</th><th width="670" align="left">Применение</th></tr></thead><tbody>
+<tr><td align="left" valign="top">PHP</td><td align="left" valign="top">Формирует страницы и обрабатывает запросы на сервере.</td></tr>
+<tr><td align="left" valign="top">JavaScript</td><td align="left" valign="top">Обрабатывает действия пользователя в браузере.</td></tr>
+<tr><td align="left" valign="top">HTML5</td><td align="left" valign="top">Задаёт структуру страниц и форм.</td></tr>
+<tr><td align="left" valign="top">CSS3</td><td align="left" valign="top">Оформляет интерфейс для компьютера и телефона.</td></tr>
+<tr><td align="left" valign="top">MySQL</td><td align="left" valign="top">Хранит данные приложения.</td></tr>
+<tr><td align="left" valign="top">Linux</td><td align="left" valign="top">Служит операционной средой веб-сервера.</td></tr>
+<tr><td align="left" valign="top">Nginx</td><td align="left" valign="top">Принимает HTTP-запросы и обслуживает сайт.</td></tr>
+</tbody></table>
+
+[Версии, зависимости и условия использования](docs/DEPENDENCIES.md).
+
+</details>
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
@@ -271,6 +303,8 @@
 <a id="-база-данных"></a>
 
 ## 💾 Данные и хранение
+
+Схема показывает, где хранятся данные сервиса земельных торгов.
 
 <p align="center"><a href="docs/diagrams/er.svg"><picture><source media="(max-width:600px)" srcset="docs/diagrams/mobile/er.svg"><img src="docs/diagrams/er.svg" width="1000" alt="Основные связи 20 таблиц"></picture></a></p>
 
@@ -284,6 +318,8 @@
 <a id="-история-изменений"></a>
 
 ## 🕘 История изменений
+
+История выпусков помогает проследить изменения сервиса земельных торгов.
 
 <details><summary>🕘 1.4.1 · 15.11.2026</summary>
 
@@ -331,6 +367,8 @@
 <a id="docs"></a>
 
 ## 📚 Документация
+
+В руководствах собраны инструкции для пользователей и сопровождающих сервиса земельных торгов.
 
 [Оглавление руководств](docs/INDEX.md)
 
