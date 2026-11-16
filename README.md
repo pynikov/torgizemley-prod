@@ -2,11 +2,9 @@
 
 <h1 align="center">ТоргиЗемлей</h1>
 
-<p align="center"><strong>Участки · Извещения · Публикации · Обращения · Задачи</strong></p>
-
-<p align="center"><strong>Версия 1.4.1</strong> · Веб-система для каталога земельных участков и работы команды</p>
-
-<p align="center"><a href="https://torgizemley.wdsr.ru/"><strong>🚀 Открыть демонстрацию</strong></a> · <a href="https://github.com/pynikov/torgizemley-prod/releases/tag/v1.4.1"><strong>📦 Скачать установщик</strong></a> · <a href="https://torgizemley.wdsr.ru/help.html"><strong>📖 Руководство</strong></a> · <a href="docs/INDEX.md"><strong>📚 Документация</strong></a></p>
+<p align="center">Посетители находят земельные участки, а команда ведёт извещения, обращения и задачи.</p>
+<p align="center">Веб-система · Версия 1.4.1</p>
+<p align="center"><a href="https://github.com/pynikov/torgizemley-prod/releases/tag/v1.4.1"><strong>📦 Скачать</strong></a> · <a href="https://torgizemley.wdsr.ru/"><strong>🔑 Демонстрация</strong></a> · <a href="docs/INSTALL.md"><strong>🛠️ Установка</strong></a> · <a href="docs/INDEX.md"><strong>📚 Документация</strong></a></p>
 
 <a id="sections"></a>
 
@@ -14,36 +12,35 @@
 
 <table align="center" width="100%">
 <tr>
-<td align="center" width="250"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Описание приложения"></picture></a></td>
-<td align="center" width="250"><a href="#demo"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="🔑 Демонстрация и доступ"></picture></a></td>
-<td align="center" width="250"><a href="#installation"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🛠️ Установка и обновление"></picture></a></td>
-<td align="center" width="250"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="💻 Основные экраны"></picture></a></td>
+<td align="center" width="25%"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Обзор"></picture></a></td>
+<td align="center" width="25%"><a href="#demo"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="🔑 Демо"></picture></a></td>
+<td align="center" width="25%"><a href="#install"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🛠️ Установка"></picture></a></td>
+<td align="center" width="25%"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="💻 Экраны"></picture></a></td>
 </tr>
 <tr>
-<td align="center" width="250"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🧭 Архитектура"></picture></a></td>
-<td align="center" width="250"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="📂 Структура проекта"></picture></a></td>
-<td align="center" width="250"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🌐 Публичная часть"></picture></a></td>
-<td align="center" width="250"><a href="#workspaces"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="👥 Рабочие разделы команды"></picture></a></td>
+<td align="center" width="25%"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🧭 Архитектура"></picture></a></td>
+<td align="center" width="25%"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="📂 Структура"></picture></a></td>
+<td align="center" width="25%"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🌐 Публичная часть"></picture></a></td>
+<td align="center" width="25%"><a href="#accounts"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="👥 Кабинеты"></picture></a></td>
 </tr>
 <tr>
-<td align="center" width="250"><a href="#administration"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🔐 Администрирование"></picture></a></td>
-<td align="center" width="250"><a href="#backend"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="🔧 Серверная часть"></picture></a></td>
-<td align="center" width="250"><a href="#technologies"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🧰 Технологии"></picture></a></td>
-<td align="center" width="250"><a href="#database"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="💾 Данные и связи"></picture></a></td>
+<td align="center" width="25%"><a href="#admin"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🔐 Управление"></picture></a></td>
+<td align="center" width="25%"><a href="#components"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="🔧 Компоненты"></picture></a></td>
+<td align="center" width="25%"><a href="#stack"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🧰 Технологии"></picture></a></td>
+<td align="center" width="25%"><a href="#data"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="💾 Данные"></picture></a></td>
 </tr>
 <tr>
-<td align="center" width="250"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/13-mobile.svg"><img src="docs/assets/menu/13.svg" width="160" alt="🕘 История изменений"></picture></a></td>
-<td align="center" width="250"><a href="docs/INDEX.md"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/14-mobile.svg"><img src="docs/assets/menu/14.svg" width="160" alt="📚 Документация"></picture></a></td>
-<td width="250" aria-hidden="true"></td>
-<td width="250" aria-hidden="true"></td>
+<td align="center" width="25%"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/13-mobile.svg"><img src="docs/assets/menu/13.svg" width="160" alt="🕘 История"></picture></a></td>
+<td align="center" width="25%"><a href="#docs"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/14-mobile.svg"><img src="docs/assets/menu/14.svg" width="160" alt="📚 Документация"></picture></a></td>
 </tr>
 </table>
 
 ---
 
 <a id="overview"></a>
+<a id="-описание-приложения"></a>
 
-## 📌 Описание приложения
+## 📌 Обзор
 
 Система объединяет каталог, условия извещений, контент сайта, обращения посетителей, модерацию отзывов и CRM-задачи. Роль администратора имеет полный доступ; сотруднику доступны рабочие материалы и задачи с учётом авторства, назначения и приватности. Регистрация посетителей, платёжная система и автоматическая подача заявок на торговые площадки не предусмотрены.
 
@@ -63,9 +60,14 @@
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
-<a id="demo"></a>
+---
 
-## 🔑 Демонстрация и доступ
+<a id="demo"></a>
+<a id="-демонстрация-и-доступ"></a>
+
+## 🔑 Демонстрация
+
+[Руководство по работе с системой](https://torgizemley.wdsr.ru/help.html).
 
 [Обзор системы](https://torgizemley.wdsr.ru/admin/login.php) открывает кабинет администратора без ввода рабочего пароля. Можно изучить каталог, карточки, публикации, обращения, календарь задач и настройки. Сохранение, удаление, импорт, отправка форм и загрузка файлов заблокированы сервером. Публичная база содержит только учебные записи.
 
@@ -73,7 +75,11 @@
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
+---
+
+<a id="install"></a>
 <a id="installation"></a>
+<a id="-установка"></a>
 
 ## 🛠️ Установка
 
@@ -89,7 +95,10 @@
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
+---
+
 <a id="screens"></a>
+<a id="-основные-экраны"></a>
 
 ## 💻 Основные экраны
 
@@ -133,7 +142,10 @@
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
+---
+
 <a id="architecture"></a>
+<a id="-архитектура"></a>
 
 ## 🧭 Архитектура
 
@@ -155,7 +167,10 @@
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
+---
+
 <a id="structure"></a>
+<a id="-структура-проекта"></a>
 
 ## 📂 Структура проекта
 
@@ -165,7 +180,10 @@
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
+---
+
 <a id="public"></a>
+<a id="-публичная-часть"></a>
 
 ## 🌐 Публичная часть
 
@@ -178,15 +196,23 @@
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
-<a id="workspaces"></a>
+---
 
-## 👥 Рабочие разделы
+<a id="accounts"></a>
+<a id="workspaces"></a>
+<a id="-рабочие-разделы"></a>
+
+## 👥 Кабинеты пользователей
 
 Сотрудник ведёт карточки участков, публикации, обращения и разрешённые задачи. Календарь и список задач поддерживают назначение, срок, приоритет, статус оплаты и приватность. Приватная задача доступна автору и администратору; назначенный сотрудник видит неприватные задачи.
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
+---
+
+<a id="admin"></a>
 <a id="administration"></a>
+<a id="-администрирование"></a>
 
 ## 🔐 Администрирование
 
@@ -197,9 +223,13 @@
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
-<a id="backend"></a>
+---
 
-## 🔧 Сервер и сопровождение
+<a id="components"></a>
+<a id="backend"></a>
+<a id="-сервер-и-сопровождение"></a>
+
+## 🔧 Компоненты
 
 [Установка](docs/INSTALL.md) · [Рабочие данные и резервирование](docs/OPERATIONS.md) · [Безопасность](SECURITY.md) · [Nginx](docs/nginx.conf.example)
 
@@ -207,7 +237,11 @@
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
+---
+
+<a id="stack"></a>
 <a id="technologies"></a>
+<a id="-технологии"></a>
 
 ## 🧰 Технологии
 
@@ -218,9 +252,13 @@
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
-<a id="database"></a>
+---
 
-## 💾 База данных
+<a id="data"></a>
+<a id="database"></a>
+<a id="-база-данных"></a>
+
+## 💾 Данные и хранение
 
 <p align="center"><a href="docs/diagrams/er.svg"><picture><source media="(max-width:600px)" srcset="docs/diagrams/mobile/er.svg"><img src="docs/diagrams/er.svg" width="1000" alt="Основные связи 20 таблиц"></picture></a></p>
 
@@ -228,7 +266,10 @@
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
+---
+
 <a id="history"></a>
+<a id="-история-изменений"></a>
 
 ## 🕘 История изменений
 
@@ -274,6 +315,14 @@
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
+
+<a id="docs"></a>
+
+## 📚 Документация
+
+[Оглавление руководств](docs/INDEX.md)
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
 
 <!-- wdsr-attribution:start -->
 

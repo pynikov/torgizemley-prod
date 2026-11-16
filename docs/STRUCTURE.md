@@ -265,32 +265,32 @@
 </details>
 <details><summary>docs/assets/menu/ · 28 файлов</summary>
 
-- `docs/assets/menu/01-mobile.svg` — Мобильная графическая кнопка: 📌 Описание приложения
-- `docs/assets/menu/01.svg` — Графическая кнопка: 📌 Описание приложения
-- `docs/assets/menu/02-mobile.svg` — Мобильная графическая кнопка: 🔑 Демонстрация и доступ
-- `docs/assets/menu/02.svg` — Графическая кнопка: 🔑 Демонстрация и доступ
-- `docs/assets/menu/03-mobile.svg` — Мобильная графическая кнопка: 🛠️ Установка и обновление
-- `docs/assets/menu/03.svg` — Графическая кнопка: 🛠️ Установка и обновление
-- `docs/assets/menu/04-mobile.svg` — Мобильная графическая кнопка: 💻 Основные экраны
-- `docs/assets/menu/04.svg` — Графическая кнопка: 💻 Основные экраны
+- `docs/assets/menu/01-mobile.svg` — Мобильная графическая кнопка: 📌 Обзор
+- `docs/assets/menu/01.svg` — Графическая кнопка: 📌 Обзор
+- `docs/assets/menu/02-mobile.svg` — Мобильная графическая кнопка: 🔑 Демо
+- `docs/assets/menu/02.svg` — Графическая кнопка: 🔑 Демо
+- `docs/assets/menu/03-mobile.svg` — Мобильная графическая кнопка: 🛠️ Установка
+- `docs/assets/menu/03.svg` — Графическая кнопка: 🛠️ Установка
+- `docs/assets/menu/04-mobile.svg` — Мобильная графическая кнопка: 💻 Экраны
+- `docs/assets/menu/04.svg` — Графическая кнопка: 💻 Экраны
 - `docs/assets/menu/05-mobile.svg` — Мобильная графическая кнопка: 🧭 Архитектура
 - `docs/assets/menu/05.svg` — Графическая кнопка: 🧭 Архитектура
-- `docs/assets/menu/06-mobile.svg` — Мобильная графическая кнопка: 📂 Структура проекта
-- `docs/assets/menu/06.svg` — Графическая кнопка: 📂 Структура проекта
+- `docs/assets/menu/06-mobile.svg` — Мобильная графическая кнопка: 📂 Структура
+- `docs/assets/menu/06.svg` — Графическая кнопка: 📂 Структура
 - `docs/assets/menu/07-mobile.svg` — Мобильная графическая кнопка: 🌐 Публичная часть
 - `docs/assets/menu/07.svg` — Графическая кнопка: 🌐 Публичная часть
-- `docs/assets/menu/08-mobile.svg` — Мобильная графическая кнопка: 👥 Рабочие разделы команды
-- `docs/assets/menu/08.svg` — Графическая кнопка: 👥 Рабочие разделы команды
-- `docs/assets/menu/09-mobile.svg` — Мобильная графическая кнопка: 🔐 Администрирование
-- `docs/assets/menu/09.svg` — Графическая кнопка: 🔐 Администрирование
-- `docs/assets/menu/10-mobile.svg` — Мобильная графическая кнопка: 🔧 Серверная часть
-- `docs/assets/menu/10.svg` — Графическая кнопка: 🔧 Серверная часть
+- `docs/assets/menu/08-mobile.svg` — Мобильная графическая кнопка: 👥 Кабинеты
+- `docs/assets/menu/08.svg` — Графическая кнопка: 👥 Кабинеты
+- `docs/assets/menu/09-mobile.svg` — Мобильная графическая кнопка: 🔐 Управление
+- `docs/assets/menu/09.svg` — Графическая кнопка: 🔐 Управление
+- `docs/assets/menu/10-mobile.svg` — Мобильная графическая кнопка: 🔧 Компоненты
+- `docs/assets/menu/10.svg` — Графическая кнопка: 🔧 Компоненты
 - `docs/assets/menu/11-mobile.svg` — Мобильная графическая кнопка: 🧰 Технологии
 - `docs/assets/menu/11.svg` — Графическая кнопка: 🧰 Технологии
-- `docs/assets/menu/12-mobile.svg` — Мобильная графическая кнопка: 💾 Данные и связи
-- `docs/assets/menu/12.svg` — Графическая кнопка: 💾 Данные и связи
-- `docs/assets/menu/13-mobile.svg` — Мобильная графическая кнопка: 🕘 История изменений
-- `docs/assets/menu/13.svg` — Графическая кнопка: 🕘 История изменений
+- `docs/assets/menu/12-mobile.svg` — Мобильная графическая кнопка: 💾 Данные
+- `docs/assets/menu/12.svg` — Графическая кнопка: 💾 Данные
+- `docs/assets/menu/13-mobile.svg` — Мобильная графическая кнопка: 🕘 История
+- `docs/assets/menu/13.svg` — Графическая кнопка: 🕘 История
 - `docs/assets/menu/14-mobile.svg` — Мобильная графическая кнопка: 📚 Документация
 - `docs/assets/menu/14.svg` — Графическая кнопка: 📚 Документация
 
