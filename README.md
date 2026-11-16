@@ -106,11 +106,15 @@
 
 [![ТоргиЗемлей — Публичная главная](docs/screenshots/home.jpg)](docs/screenshots/home.jpg)
 
+Посетитель переходит с главной к опубликованным участкам.
+
 </details>
 
 <details><summary>🖼️ Каталог</summary>
 
 [![ТоргиЗемлей — Каталог](docs/screenshots/catalog.jpg)](docs/screenshots/catalog.jpg)
+
+Каталог показывает участки, доступные для просмотра.
 
 </details>
 
@@ -118,11 +122,15 @@
 
 [![ТоргиЗемлей — Карточка участка](docs/screenshots/object.jpg)](docs/screenshots/object.jpg)
 
+Карточка открывает сведения о выбранном участке.
+
 </details>
 
 <details><summary>🖼️ Вход и обзор</summary>
 
 [![ТоргиЗемлей — Вход и обзор](docs/screenshots/entry.jpg)](docs/screenshots/entry.jpg)
+
+Сотрудник переходит к входу в рабочее пространство.
 
 </details>
 
@@ -130,11 +138,15 @@
 
 [![ТоргиЗемлей — Панель администратора](docs/screenshots/dashboard.jpg)](docs/screenshots/dashboard.jpg)
 
+Администратор открывает инструменты управления системой.
+
 </details>
 
 <details><summary>🖼️ Календарь задач</summary>
 
 [![ТоргиЗемлей — Календарь задач](docs/screenshots/crm.jpg)](docs/screenshots/crm.jpg)
+
+Календарь показывает задачи на выбранные даты.
 
 </details>
 
