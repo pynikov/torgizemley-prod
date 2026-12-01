@@ -63,7 +63,7 @@
         <div class="footer-bottom">
             <div class="footer-copyright-left">
                 <p><?php echo appEscape(getSetting('company_legal_name', 'Общество с ограниченной ответственностью "Аукцион Земельных Участков"')); ?></p>
-                <p>Copyright © <?php echo appEscape(getSetting('copyright_year', '2025 - 2026')); ?> <?php echo appEscape(getSetting('site_name', SITE_NAME)); ?></p>
+                
             </div>
             <div class="footer-links-center">
                 <a href="<?php echo url('page/terms'); ?>">Пользовательское соглашение</a>
@@ -148,7 +148,8 @@
                 }
             </style>
         </div>
-    </footer>
+    <?= appFooter() ?>
+</footer>
     
     <!-- Bootstrap JS -->
     <script src="/assets/vendor/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
