@@ -87,6 +87,10 @@
 <link rel="stylesheet" href="/assets/portfolio-archive.css">
 </head>
 <body>
+<aside class="portfolio-archive" aria-label="Статус проекта">
+  <strong>Проект закрыт</strong>
+  <span>Сайт сохранён как пример работы в <a href="https://pynikov.ru/#projects">портфолио разработчика</a>.</span>
+</aside>
     <?php
     // Собираем статистику посещений
     if (file_exists(__DIR__ . '/../../includes/analytics.php')) {
@@ -308,9 +312,6 @@
         </nav>
         <?php endif; ?>
     </header>
-<aside class="portfolio-archive" aria-label="Статус проекта">
-  <strong>Проект закрыт</strong>
-  <span>Сайт сохранён как пример работы в <a href="https://pynikov.ru/#projects">портфолио разработчика</a>.</span>
-</aside>
+
     
     <main class="main-content">
