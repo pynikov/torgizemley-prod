@@ -84,6 +84,7 @@
     <link rel="icon" type="image/png" href="<?php echo url('favicon.php'); ?>?v=<?php echo time(); ?>">
     <link rel="icon" type="image/x-icon" href="<?php echo asset('images/favicon.ico'); ?>?v=<?php echo time(); ?>">
     <link rel="apple-touch-icon" href="<?php echo url('favicon.php'); ?>?v=<?php echo time(); ?>">
+<link rel="stylesheet" href="/assets/portfolio-archive.css">
 </head>
 <body>
     <?php
@@ -307,5 +308,9 @@
         </nav>
         <?php endif; ?>
     </header>
+<aside class="portfolio-archive" aria-label="Статус проекта">
+  <strong>Проект закрыт</strong>
+  <span>Сайт сохранён как пример работы в <a href="https://pynikov.ru/#projects">портфолио разработчика</a>.</span>
+</aside>
     
     <main class="main-content">

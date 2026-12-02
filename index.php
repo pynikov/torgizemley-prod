@@ -287,5 +287,4 @@ include TEMPLATES_PATH . DEFAULT_TEMPLATE . '/header.php';
 <!-- Блок ОТЗЫВЫ -->
 <?php include TEMPLATES_PATH . DEFAULT_TEMPLATE . '/reviews_section.php'; ?>
 
-<script src="/assets/project-notice.js" defer></script>
 <?php include TEMPLATES_PATH . DEFAULT_TEMPLATE . '/footer.php'; ?>
